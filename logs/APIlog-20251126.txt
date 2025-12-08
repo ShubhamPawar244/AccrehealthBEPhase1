@@ -1,0 +1,412 @@
+2025-11-26 10:22:48.704 +05:30 [WRN] Server nikhil:35764:4a20e76c was considered dead by other servers, restarting...
+2025-11-26 10:22:48.716 +05:30 [INF] Server nikhil:35764:4a20e76c caught restart signal...
+2025-11-26 10:22:48.722 +05:30 [WRN] Server nikhil:35764:4a20e76c stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-26 10:22:48.873 +05:30 [INF] Server nikhil:35764:4a20e76c successfully reported itself as stopped in 27.9986 ms
+2025-11-26 10:22:48.978 +05:30 [INF] Server nikhil:35764:4a20e76c has been stopped in total 256.3687 ms
+2025-11-26 10:22:49.045 +05:30 [INF] Server nikhil:35764:56fbeefc successfully announced in 17.8439 ms
+2025-11-26 10:22:49.059 +05:30 [INF] Server nikhil:35764:56fbeefc is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 10:22:49.100 +05:30 [INF] Server nikhil:35764:56fbeefc all the dispatchers started
+2025-11-26 10:41:02.092 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-26 10:41:02.186 +05:30 [INF] Executed DbCommand (88ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-26 10:41:02.219 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-26 10:41:02.262 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.295 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.322 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.450 +05:30 [INF] Executed DbCommand (122ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-26 10:41:02.477 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.505 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.533 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.582 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-26 10:41:02.663 +05:30 [INF] Executed DbCommand (77ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.688 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:02.774 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailId]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')
+2025-11-26 10:41:02.821 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:02.972 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailId]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')
+2025-11-26 10:41:02.997 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:03.030 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:03.069 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-26 10:41:03.116 +05:30 [INF] Executed DbCommand (35ms) [Parameters=[@__sendMail_FacilityId_0='?' (DbType = Int64), @__sendMail_ModuleId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailCredentialId], [t].[CreatedBy], [t].[CreatedDate], [t].[FacilityId], [t].[IsDelete], [t].[MailHeader], [t].[MailId], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ModuleId], [t].[Password], [t].[ScreenName]
+FROM [tbl_MM_MailCredentials] AS [t]
+WHERE ([t].[FacilityId] = @__sendMail_FacilityId_0) AND ([t].[ModuleId] = @__sendMail_ModuleId_1)
+2025-11-26 10:41:03.221 +05:30 [WRN] The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+2025-11-26 10:41:03.260 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[GroupId], [t].[ClientID], [t].[ClientSecret], [t].[CreatedBy], [t].[CreatedDate], [t].[EnableSSL], [t].[EnableTLS], [t].[GroupLogo], [t].[HeaderSkinColor], [t].[HomePagePendingTile], [t].[HostedURL], [t].[HostedserverPath], [t].[IsDelete], [t].[IsEnableStaffDemographic], [t].[IsGroupwiseMailConfig], [t].[IsGroupwiseMaster], [t].[IsSameEmail], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ScreenName], [t].[SessionIdleTimeInMinutes], [t].[SidebarSkinColor], [t].[TenantID]
+FROM [tbl_GroupConfig] AS [t]
+2025-11-26 10:41:03.376 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__sendMail_FacilityId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[FacilityId], [t].[Address], [t].[ClientID], [t].[ClientSecret], [t].[CompanyId], [t].[ContactPersonEmail], [t].[ContactPersonMobile], [t].[ContactPersonName], [t].[CreatedBy], [t].[CreatedDate], [t].[Email], [t].[EnableSSL], [t].[EnableTLS], [t].[FacilityCode], [t].[FacilityName], [t].[Fax], [t].[IsActive], [t].[IsDelete], [t].[LogoPath], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RegionId], [t].[ScreenName], [t].[TelephoneNumber], [t].[TenantID], [t].[WebsiteURL]
+FROM [tbl_Facility] AS [t]
+WHERE [t].[FacilityId] = @__sendMail_FacilityId_0
+2025-11-26 10:41:08.998 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-26 10:41:09.285 +05:30 [INF] Executed DbCommand (63ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Int32), @p10='?' (Size = 4000), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (Size = 4000), @p14='?' (Size = 4000), @p15='?' (DbType = Int32), @p16='?' (Size = 4000), @p17='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_MailLog] ([CCMailId], [CreatedBy], [CreatedDate], [FacilityId], [FromMailId], [HTMLTemplate], [IsDelete], [LogType], [MailError], [MailStatus], [MailSubject], [MenuId], [ModuleId], [ReferenceNo], [ReminderRemarks], [TemplateId], [ToMailId], [ToUserId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+SELECT [MailLogId]
+FROM [tbl_MailLog]
+WHERE @@ROWCOUNT = 1 AND [MailLogId] = scope_identity();
+2025-11-26 10:41:09.440 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p7='?' (DbType = Int64), @p0='?' (DbType = Int64), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime2), @p5='?' (DbType = DateTime2), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AuditOccurrence_1] SET [AuditScheduleId] = @p0, [CreatedAt] = @p1, [IcalUid] = @p2, [IsInviteSent] = @p3, [OccurrenceEnd] = @p4, [OccurrenceStart] = @p5, [OccurrenceStatus] = @p6
+WHERE [OccurrenceId] = @p7;
+SELECT @@ROWCOUNT;
+2025-11-26 10:41:09.507 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-26 10:41:09.530 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:09.551 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-26 10:41:09.575 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailId]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')
+2025-11-26 10:41:09.607 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:09.633 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailId]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')
+2025-11-26 10:41:09.655 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:09.692 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailId]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')
+2025-11-26 10:41:09.715 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:09.741 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE ([t].[UserId] = @__userId_0) AND ([t].[IsDelete] = CAST(0 AS bit))
+2025-11-26 10:41:09.747 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-26 10:41:09.767 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__sendMail_FacilityId_0='?' (DbType = Int64), @__sendMail_ModuleId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[MailCredentialId], [t].[CreatedBy], [t].[CreatedDate], [t].[FacilityId], [t].[IsDelete], [t].[MailHeader], [t].[MailId], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ModuleId], [t].[Password], [t].[ScreenName]
+FROM [tbl_MM_MailCredentials] AS [t]
+WHERE ([t].[FacilityId] = @__sendMail_FacilityId_0) AND ([t].[ModuleId] = @__sendMail_ModuleId_1)
+2025-11-26 10:41:09.789 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[GroupId], [t].[ClientID], [t].[ClientSecret], [t].[CreatedBy], [t].[CreatedDate], [t].[EnableSSL], [t].[EnableTLS], [t].[GroupLogo], [t].[HeaderSkinColor], [t].[HomePagePendingTile], [t].[HostedURL], [t].[HostedserverPath], [t].[IsDelete], [t].[IsEnableStaffDemographic], [t].[IsGroupwiseMailConfig], [t].[IsGroupwiseMaster], [t].[IsSameEmail], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ScreenName], [t].[SessionIdleTimeInMinutes], [t].[SidebarSkinColor], [t].[TenantID]
+FROM [tbl_GroupConfig] AS [t]
+2025-11-26 10:41:09.816 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@__sendMail_FacilityId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[FacilityId], [t].[Address], [t].[ClientID], [t].[ClientSecret], [t].[CompanyId], [t].[ContactPersonEmail], [t].[ContactPersonMobile], [t].[ContactPersonName], [t].[CreatedBy], [t].[CreatedDate], [t].[Email], [t].[EnableSSL], [t].[EnableTLS], [t].[FacilityCode], [t].[FacilityName], [t].[Fax], [t].[IsActive], [t].[IsDelete], [t].[LogoPath], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RegionId], [t].[ScreenName], [t].[TelephoneNumber], [t].[TenantID], [t].[WebsiteURL]
+FROM [tbl_Facility] AS [t]
+WHERE [t].[FacilityId] = @__sendMail_FacilityId_0
+2025-11-26 10:41:15.129 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-26 10:41:15.275 +05:30 [INF] Executed DbCommand (107ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Int32), @p10='?' (Size = 4000), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (Size = 4000), @p14='?' (Size = 4000), @p15='?' (DbType = Int32), @p16='?' (Size = 4000), @p17='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_MailLog] ([CCMailId], [CreatedBy], [CreatedDate], [FacilityId], [FromMailId], [HTMLTemplate], [IsDelete], [LogType], [MailError], [MailStatus], [MailSubject], [MenuId], [ModuleId], [ReferenceNo], [ReminderRemarks], [TemplateId], [ToMailId], [ToUserId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+SELECT [MailLogId]
+FROM [tbl_MailLog]
+WHERE @@ROWCOUNT = 1 AND [MailLogId] = scope_identity();
+2025-11-26 10:41:15.367 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p7='?' (DbType = Int64), @p0='?' (DbType = Int64), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime2), @p5='?' (DbType = DateTime2), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AuditOccurrence_1] SET [AuditScheduleId] = @p0, [CreatedAt] = @p1, [IcalUid] = @p2, [IsInviteSent] = @p3, [OccurrenceEnd] = @p4, [OccurrenceStart] = @p5, [OccurrenceStatus] = @p6
+WHERE [OccurrenceId] = @p7;
+SELECT @@ROWCOUNT;
+2025-11-26 11:43:58.796 +05:30 [INF] Server nikhil:35764:56fbeefc caught stopping signal...
+2025-11-26 11:43:58.848 +05:30 [INF] Application is shutting down...
+2025-11-26 11:43:58.917 +05:30 [INF] Server nikhil:35764:56fbeefc All dispatchers stopped
+2025-11-26 11:43:58.986 +05:30 [INF] Server nikhil:35764:56fbeefc successfully reported itself as stopped in 66.9415 ms
+2025-11-26 11:43:58.987 +05:30 [INF] Server nikhil:35764:56fbeefc has been stopped in total 139.9628 ms
+2025-11-26 12:22:19.727 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 12:22:19.992 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-26 12:22:20.344 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-26 12:22:22.281 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-26 12:22:22.282 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-26 12:22:22.289 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-26 12:22:22.292 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-26 12:22:22.293 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-26 12:22:22.306 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 12:22:22.308 +05:30 [INF] Hosting environment: Development
+2025-11-26 12:22:22.309 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-26 12:22:22.326 +05:30 [INF] Server nikhil:32612:79c8564e successfully announced in 22.1711 ms
+2025-11-26 12:22:22.332 +05:30 [INF] Server nikhil:32612:79c8564e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 12:22:22.340 +05:30 [INF] Server nikhil:32612:79c8564e all the dispatchers started
+2025-11-26 12:38:16.166 +05:30 [INF] Server nikhil:32612:79c8564e caught stopping signal...
+2025-11-26 12:38:16.168 +05:30 [INF] Application is shutting down...
+2025-11-26 12:38:16.555 +05:30 [INF] Server nikhil:32612:79c8564e All dispatchers stopped
+2025-11-26 12:38:16.573 +05:30 [INF] Server nikhil:32612:79c8564e successfully reported itself as stopped in 15.3788 ms
+2025-11-26 12:38:16.574 +05:30 [INF] Server nikhil:32612:79c8564e has been stopped in total 406.4733 ms
+2025-11-26 12:45:08.656 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 12:45:08.716 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-26 12:45:09.166 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-26 12:45:10.326 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-26 12:45:10.327 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-26 12:45:10.334 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-26 12:45:10.336 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-26 12:45:10.338 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-26 12:45:10.351 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 12:45:10.353 +05:30 [INF] Hosting environment: Development
+2025-11-26 12:45:10.354 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-26 12:45:10.420 +05:30 [INF] Server nikhil:26004:008ce671 successfully announced in 70.536 ms
+2025-11-26 12:45:10.424 +05:30 [INF] Server nikhil:26004:008ce671 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 12:45:10.434 +05:30 [INF] Server nikhil:26004:008ce671 all the dispatchers started
+2025-11-26 12:50:09.141 +05:30 [INF] Server nikhil:26004:008ce671 caught stopping signal...
+2025-11-26 12:50:09.148 +05:30 [INF] Application is shutting down...
+2025-11-26 12:50:09.676 +05:30 [INF] Server nikhil:26004:008ce671 caught stopped signal...
+2025-11-26 12:50:09.955 +05:30 [INF] Server nikhil:26004:008ce671 All dispatchers stopped
+2025-11-26 12:50:09.993 +05:30 [INF] Server nikhil:26004:008ce671 successfully reported itself as stopped in 34.7966 ms
+2025-11-26 12:50:09.995 +05:30 [INF] Server nikhil:26004:008ce671 has been stopped in total 847.1204 ms
+2025-11-26 12:50:27.846 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 12:50:28.238 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-26 12:50:28.931 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-26 12:50:32.054 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-26 12:50:32.055 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-26 12:50:32.070 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-26 12:50:32.072 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-26 12:50:32.074 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-26 12:50:32.097 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 12:50:32.100 +05:30 [INF] Hosting environment: Development
+2025-11-26 12:50:32.102 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-26 12:50:32.159 +05:30 [INF] Server nikhil:42044:2532d660 successfully announced in 65.7688 ms
+2025-11-26 12:50:32.165 +05:30 [INF] Server nikhil:42044:2532d660 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 12:50:32.182 +05:30 [INF] Server nikhil:42044:2532d660 all the dispatchers started
+2025-11-26 12:50:36.999 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-26 12:50:37.147 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 149.1764ms
+2025-11-26 12:50:37.435 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-26 12:50:37.890 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 454.5965ms
+2025-11-26 12:52:06.248 +05:30 [WRN] Failed to process the job '19999': an exception occurred. Retry attempt 1 of 10 will be performed in 00:00:41.
+System.InvalidOperationException: The relationship from 'AM_AnswerAttachment.AuditAnswer' to 'AM_AuditAnswer' with foreign key properties {'AnswerId' : int} cannot target the primary key {'AnswerId' : long} because it is not compatible. Configure a principal key or a set of foreign key properties with compatible types for this relationship.
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelValidator.ValidateNoShadowKeys(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.RelationalModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.SqlServer.Infrastructure.Internal.SqlServerModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelRuntimeInitializer.Initialize(IModel model, Boolean designTime, IDiagnosticsLogger`1 validationLogger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelSource.GetModel(DbContext context, ModelCreationDependencies modelCreationDependencies, Boolean designTime)
+   at Microsoft.EntityFrameworkCore.Internal.DbContextServices.CreateModel(Boolean designTime)
+   at Microsoft.EntityFrameworkCore.Internal.DbContextServices.get_Model()
+   at Microsoft.EntityFrameworkCore.Infrastructure.EntityFrameworkServicesBuilder.<>c.<TryAddCoreServices>b__8_4(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(Type serviceType, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Microsoft.EntityFrameworkCore.DbContext.get_DbContextDependencies()
+   at Microsoft.EntityFrameworkCore.DbContext.get_ContextServices()
+   at Microsoft.EntityFrameworkCore.DbContext.get_Model()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.get_EntityType()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.CheckState()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.get_EntityQueryable()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.System.Linq.IQueryable.get_Provider()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.Include[TEntity,TProperty](IQueryable`1 source, Expression`1 navigationPropertyPath)
+   at WebAPI.Repositories.AuditModule.AuditScheduleRepository.GetOccurrencesByDateAsync(DateTime date) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Respository\Implementation\AuditModule\AuditScheduleRepository.cs:line 589
+   at WebAPI.Services.AuditModule.AuditScheduleService.ProcessTodaysOccurrencesAsync() in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Services\Implementation\AuditModule\AuditScheduleService.cs:line 1579
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+2025-11-26 12:54:06.816 +05:30 [WRN] Failed to process the job '20001': an exception occurred. Retry attempt 1 of 10 will be performed in 00:00:31.
+System.InvalidOperationException: The relationship from 'AM_AnswerAttachment.AuditAnswer' to 'AM_AuditAnswer' with foreign key properties {'AnswerId' : int} cannot target the primary key {'AnswerId' : long} because it is not compatible. Configure a principal key or a set of foreign key properties with compatible types for this relationship.
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelValidator.ValidateNoShadowKeys(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.RelationalModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.SqlServer.Infrastructure.Internal.SqlServerModelValidator.Validate(IModel model, IDiagnosticsLogger`1 logger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelRuntimeInitializer.Initialize(IModel model, Boolean designTime, IDiagnosticsLogger`1 validationLogger)
+   at Microsoft.EntityFrameworkCore.Infrastructure.ModelSource.GetModel(DbContext context, ModelCreationDependencies modelCreationDependencies, Boolean designTime)
+   at Microsoft.EntityFrameworkCore.Internal.DbContextServices.CreateModel(Boolean designTime)
+   at Microsoft.EntityFrameworkCore.Internal.DbContextServices.get_Model()
+   at Microsoft.EntityFrameworkCore.Infrastructure.EntityFrameworkServicesBuilder.<>c.<TryAddCoreServices>b__8_4(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(Type serviceType, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Microsoft.EntityFrameworkCore.DbContext.get_DbContextDependencies()
+   at Microsoft.EntityFrameworkCore.DbContext.get_ContextServices()
+   at Microsoft.EntityFrameworkCore.DbContext.get_Model()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.get_EntityType()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.CheckState()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.get_EntityQueryable()
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.System.Linq.IQueryable.get_Provider()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.Include[TEntity,TProperty](IQueryable`1 source, Expression`1 navigationPropertyPath)
+   at WebAPI.Repositories.AuditModule.AuditScheduleRepository.GetOccurrencesByDateAsync(DateTime date) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Respository\Implementation\AuditModule\AuditScheduleRepository.cs:line 589
+   at WebAPI.Services.AuditModule.AuditScheduleService.ProcessTodaysOccurrencesAsync() in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Services\Implementation\AuditModule\AuditScheduleService.cs:line 1579
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+2025-11-26 12:55:15.126 +05:30 [INF] Server nikhil:42044:2532d660 caught stopping signal...
+2025-11-26 12:55:15.129 +05:30 [INF] Application is shutting down...
+2025-11-26 12:55:15.644 +05:30 [INF] Server nikhil:42044:2532d660 caught stopped signal...
+2025-11-26 12:55:15.768 +05:30 [INF] Server nikhil:42044:2532d660 All dispatchers stopped
+2025-11-26 12:55:15.804 +05:30 [INF] Server nikhil:42044:2532d660 successfully reported itself as stopped in 32.1504 ms
+2025-11-26 12:55:15.805 +05:30 [INF] Server nikhil:42044:2532d660 has been stopped in total 676.3641 ms
+2025-11-26 12:56:50.726 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 12:56:50.820 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-26 12:56:51.367 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-26 12:56:52.977 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-26 12:56:52.978 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-26 12:56:52.991 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-26 12:56:52.993 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-26 12:56:52.994 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-26 12:56:53.017 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 12:56:53.020 +05:30 [INF] Hosting environment: Development
+2025-11-26 12:56:53.021 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-26 12:56:53.047 +05:30 [INF] Server nikhil:32916:b645fedd successfully announced in 34.9903 ms
+2025-11-26 12:56:53.055 +05:30 [INF] Server nikhil:32916:b645fedd is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 12:56:53.069 +05:30 [INF] Server nikhil:32916:b645fedd all the dispatchers started
+2025-11-26 13:01:12.259 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditExecution/start-audit application/json-patch+json 237
+2025-11-26 13:01:12.395 +05:30 [INF] CORS policy execution successful.
+2025-11-26 13:01:12.457 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.StartAudit (WebAPI)'
+2025-11-26 13:01:12.518 +05:30 [INF] Route matched with {action = "StartAudit", controller = "AuditExecution"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] StartAudit(WebAPI.Models.AuditModule.AuditStart) on controller WebAPI.Controllers.AuditModule.AuditExecutionController (WebAPI).
+2025-11-26 13:01:13.919 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-26 13:01:13.946 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditExecutionController.StartAudit (WebAPI) in 1415.8433ms
+2025-11-26 13:01:13.952 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.StartAudit (WebAPI)'
+2025-11-26 13:01:13.963 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditExecution/start-audit application/json-patch+json 237 - 400 372 application/json;+charset=utf-8 1704.6618ms
+2025-11-26 14:05:32.115 +05:30 [WRN] Server nikhil:32916:b645fedd was considered dead by other servers, restarting...
+2025-11-26 14:05:32.117 +05:30 [INF] Server nikhil:32916:b645fedd caught restart signal...
+2025-11-26 14:05:32.159 +05:30 [WRN] Server nikhil:32916:b645fedd stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-26 14:05:32.181 +05:30 [INF] Server nikhil:32916:b645fedd successfully reported itself as stopped in 17.2304 ms
+2025-11-26 14:05:32.183 +05:30 [INF] Server nikhil:32916:b645fedd has been stopped in total 61.5497 ms
+2025-11-26 14:05:32.201 +05:30 [INF] Server nikhil:32916:2d7b3569 successfully announced in 15.8699 ms
+2025-11-26 14:05:32.205 +05:30 [INF] Server nikhil:32916:2d7b3569 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 14:05:32.219 +05:30 [INF] Server nikhil:32916:2d7b3569 all the dispatchers started
+2025-11-26 14:11:00.113 +05:30 [INF] Server nikhil:32916:2d7b3569 caught stopping signal...
+2025-11-26 14:11:00.116 +05:30 [INF] Application is shutting down...
+2025-11-26 14:11:00.641 +05:30 [INF] Server nikhil:32916:2d7b3569 caught stopped signal...
+2025-11-26 14:11:00.751 +05:30 [INF] Server nikhil:32916:2d7b3569 All dispatchers stopped
+2025-11-26 14:11:00.786 +05:30 [INF] Server nikhil:32916:2d7b3569 successfully reported itself as stopped in 33.1073 ms
+2025-11-26 14:11:00.787 +05:30 [INF] Server nikhil:32916:2d7b3569 has been stopped in total 670.9145 ms
+2025-11-26 14:12:15.962 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 14:12:16.045 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-26 14:12:16.477 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-26 14:12:18.137 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-26 14:12:18.171 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-26 14:12:18.213 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-26 14:12:18.224 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-26 14:12:18.234 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-26 14:12:18.277 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 14:12:18.281 +05:30 [INF] Hosting environment: Development
+2025-11-26 14:12:18.284 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-26 14:12:18.516 +05:30 [INF] Server nikhil:24952:05f193cb successfully announced in 259.2676 ms
+2025-11-26 14:12:18.524 +05:30 [INF] Server nikhil:24952:05f193cb is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-26 14:12:18.537 +05:30 [INF] Server nikhil:24952:05f193cb all the dispatchers started
