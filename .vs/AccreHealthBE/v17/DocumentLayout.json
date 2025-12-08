@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\Common\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Common\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Implementation\\AuditModule\\AMTempletRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Implementation\\AuditModule\\AMTempletRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Contracts\\AuditModule\\TempletService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Contracts\\AuditModule\\TempletService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Implementation\\AuditModule\\ITemplateService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Respository\\Implementation\\AuditModule\\ITemplateService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\AuditModule\\AM_Template.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\AuditModule\\AM_Template.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Controllers\\AuditModule\\AuditModuleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\AuditModule\\AuditModuleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\Common\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\Common\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\Common\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:41:58.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AMTempletRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Implementation\\AuditModule\\AMTempletRepository.cs",
+              "RelativeDocumentMoniker": "Services\\Implementation\\AuditModule\\AMTempletRepository.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Implementation\\AuditModule\\AMTempletRepository.cs",
+              "RelativeToolTip": "Services\\Implementation\\AuditModule\\AMTempletRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:40:11.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:48:11.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TempletService.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Contracts\\AuditModule\\TempletService.cs",
+              "RelativeDocumentMoniker": "Services\\Contracts\\AuditModule\\TempletService.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Services\\Contracts\\AuditModule\\TempletService.cs",
+              "RelativeToolTip": "Services\\Contracts\\AuditModule\\TempletService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:38:38.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITemplateService.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Implementation\\AuditModule\\ITemplateService.cs",
+              "RelativeDocumentMoniker": "Respository\\Implementation\\AuditModule\\ITemplateService.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Implementation\\AuditModule\\ITemplateService.cs",
+              "RelativeToolTip": "Respository\\Implementation\\AuditModule\\ITemplateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:38:13.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAMTemplateRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs",
+              "RelativeDocumentMoniker": "Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs",
+              "RelativeToolTip": "Respository\\Contracts\\AuditModule\\IAMTemplateRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:37:30.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AM_Template.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\AuditModule\\AM_Template.cs",
+              "RelativeDocumentMoniker": "Models\\AuditModule\\AM_Template.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Models\\AuditModule\\AM_Template.cs",
+              "RelativeToolTip": "Models\\AuditModule\\AM_Template.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:36:45.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuditModuleController.cs",
+              "DocumentMoniker": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Controllers\\AuditModule\\AuditModuleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuditModule\\AuditModuleController.cs",
+              "ToolTip": "C:\\Users\\Nikhil Mulay\\Desktop\\AccreHealthBE\\Controllers\\AuditModule\\AuditModuleController.cs",
+              "RelativeToolTip": "Controllers\\AuditModule\\AuditModuleController.cs",
+              "ViewState": "AgIAALsBAAAAAAAAAAAAAMoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:35:18.48Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
