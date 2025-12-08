@@ -1,0 +1,7 @@
+**/bin
+**/obj
+.vs
+logs
+*.user
+*.md
+Attachments/*   # remove this line if you actually need to ship these files
