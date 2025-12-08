@@ -1,0 +1,898 @@
+2025-11-18 17:33:34.814 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-18 17:33:35.242 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-18 17:33:36.037 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-18 17:33:38.404 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-18 17:33:38.405 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-18 17:33:38.416 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-18 17:33:38.417 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2025-11-18 17:33:38.419 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-18 17:33:38.436 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-18 17:33:38.438 +05:30 [INF] Hosting environment: Development
+2025-11-18 17:33:38.439 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-18 17:33:38.591 +05:30 [INF] Server nikhil:40688:9057d983 successfully announced in 158.7068 ms
+2025-11-18 17:33:38.595 +05:30 [INF] Server nikhil:40688:9057d983 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 17:33:38.605 +05:30 [INF] Server nikhil:40688:9057d983 all the dispatchers started
+2025-11-18 17:34:10.405 +05:30 [WRN] Navigations 'AM_Standard.requirement' and 'Requirement.Standards' were separated into two relationships since the [ForeignKey] attribute was specified on navigations on both sides.
+2025-11-18 17:34:10.743 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-18 17:34:11.026 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:34:11.532 +05:30 [INF] Executed DbCommand (164ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:34:33.525 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-18 17:34:33.609 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 84.3317ms
+2025-11-18 17:34:33.964 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-18 17:34:34.273 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 308.8098ms
+2025-11-18 17:35:10.072 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:35:10.093 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:35:40.591 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule?facilityId=2&menuId=2 - -
+2025-11-18 17:35:40.730 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-18 17:35:40.736 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-18 17:35:40.739 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule?facilityId=2&menuId=2 - - - 401 0 - 147.4572ms
+2025-11-18 17:36:10.854 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:36:10.873 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:37:11.365 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:37:11.386 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:38:11.770 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:38:11.788 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:39:18.046 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Login/Login application/json-patch+json 125
+2025-11-18 17:39:18.164 +05:30 [INF] CORS policy execution successful.
+2025-11-18 17:39:18.191 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2025-11-18 17:39:18.226 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+2025-11-18 17:39:18.230 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.Common.LoginController.Login (WebAPI)'
+2025-11-18 17:39:18.265 +05:30 [INF] Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(WebAPI.Models.Common.UserMaster) on controller WebAPI.Controllers.Common.LoginController (WebAPI).
+2025-11-18 17:39:18.318 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:39:18.328 +05:30 [WRN] The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+2025-11-18 17:39:18.357 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[ADConfigurationId], [t].[ADIdentityProvider], [t].[ADRequired], [t].[CreatedBy], [t].[CreatedDate], [t].[DataSyncRequired], [t].[IsADSyncErrorMailSend], [t].[MailId], [t].[MailPassword], [t].[ModifiedBy], [t].[ModifiedDate], [t].[PostLogoutURL], [t].[WindowsUserName], [t].[WindowsUserPassword]
+FROM [tbl_ADConfiguration] AS [t]
+2025-11-18 17:39:18.507 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[DataSyncNotifyId], [t].[ADConfigurationId], [t0].[UserName], [t1].[DepartmentName] AS [Department], [t2].[DesignationName] AS [Designation], [t].[UserId], [t3].[FacilityName], [t4].[CompanyName], [t0].[DefaultFacilityId] AS [FacilityId]
+FROM [tbl_MM_SD_DataSyncNotifiedStaffs] AS [t]
+INNER JOIN [tbl_MM_User] AS [t0] ON [t].[UserId] = [t0].[UserId]
+INNER JOIN [tbl_MM_Department] AS [t1] ON [t0].[DepartmentId] = [t1].[DepartmentId]
+INNER JOIN [tbl_MM_Designation] AS [t2] ON [t0].[DesignationId] = [t2].[DesignationId]
+INNER JOIN [tbl_Facility] AS [t3] ON [t0].[DefaultFacilityId] = [t3].[FacilityId]
+INNER JOIN [tbl_Company] AS [t4] ON [t3].[CompanyId] = [t4].[CompanyId]
+2025-11-18 17:39:18.540 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[AzureADConfigurationId], [t].[ADConfigurationId], [t].[ClientId], [t].[ClientSecret], [t].[CompanyId], [t].[TenantId]
+FROM [tbl_AzureADConfiguration] AS [t]
+2025-11-18 17:39:18.573 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[ClientAttributesId], [t].[ADIdentityProvider], [t].[AttributesName], [t].[CreatedBy], [t].[CreatedDate], [t].[DisplayName], [t].[IsRequiredByClient], [t].[ModifiedBy], [t].[ModifiedDate]
+FROM [tbl_ClientAttributes] AS [t]
+2025-11-18 17:39:18.614 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[CompanyId], [t].[CompanyCode], [t].[CompanyName], [t].[CreatedBy], [t].[CreatedDate], [t].[IsActive], [t].[IsDelete], [t].[LicenseActivatedDate], [t].[LicenseKey], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RenewalDate], [t].[ScreenName], [t].[isFooterLinkHide], [t].[isFooterLogoHide]
+FROM [tbl_Company] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-18 17:39:18.677 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[FacilityId], [t].[Address], [t].[ClientID], [t].[ClientSecret], [t].[CompanyId], [t].[ContactPersonEmail], [t].[ContactPersonMobile], [t].[ContactPersonName], [t].[CreatedBy], [t].[CreatedDate], [t].[Email], [t].[EnableSSL], [t].[EnableTLS], [t].[FacilityCode], [t].[FacilityName], [t].[Fax], [t].[IsActive], [t].[IsDelete], [t].[LogoPath], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RegionId], [t].[ScreenName], [t].[TelephoneNumber], [t].[TenantID], [t].[WebsiteURL]
+FROM [tbl_Facility] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-18 17:39:26.156 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__8__locals1_EmployeeID_0='?' (Size = 4000), @__pwdEncrypted_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE (((([t].[EmployeeID] = @__8__locals1_EmployeeID_0) AND ([t].[Password] = @__pwdEncrypted_1)) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')) AND ([t].[IsUserLocked] = CAST(0 AS bit))
+2025-11-18 17:39:26.269 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__8__locals1_EmployeeID_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Autoid], [t].[CreatedBy], [t].[CreatedDate], [t].[EmployeeId], [t].[FacilityId], [t].[IsPasswordReset], [t].[LinkExpiryDate], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ResetURLLink]
+FROM [tbl_mm_resetPasswordLinkLog] AS [t]
+WHERE [t].[EmployeeId] = @__8__locals1_EmployeeID_0
+2025-11-18 17:39:26.334 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[GroupId], [t].[ClientID], [t].[ClientSecret], [t].[CreatedBy], [t].[CreatedDate], [t].[EnableSSL], [t].[EnableTLS], [t].[GroupLogo], [t].[HeaderSkinColor], [t].[HomePagePendingTile], [t].[HostedURL], [t].[HostedserverPath], [t].[IsDelete], [t].[IsEnableStaffDemographic], [t].[IsGroupwiseMailConfig], [t].[IsGroupwiseMaster], [t].[IsSameEmail], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ScreenName], [t].[SessionIdleTimeInMinutes], [t].[SidebarSkinColor], [t].[TenantID]
+FROM [tbl_GroupConfig] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-18 17:39:26.402 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__authUser_ADUserLogonName_0='?' (Size = 4000), @__authUser_MailId_1='?' (Size = 4000), @__authUser_EmployeeID_2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[ADUserLogonName] = @__authUser_ADUserLogonName_0) OR ([t].[MailId] = @__authUser_MailId_1)) OR ([t].[EmployeeID] = @__authUser_EmployeeID_2)
+2025-11-18 17:39:26.666 +05:30 [INF] Executed DbCommand (135ms) [Parameters=[@p1='?' (DbType = Int64), @p0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [tbl_MM_User] SET [LastLoginDateTime] = @p0
+WHERE [UserId] = @p1;
+SELECT @@ROWCOUNT;
+2025-11-18 17:39:26.836 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int64), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Int64), @p7='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_EventLog] ([EventDetails], [EventName], [EventTimestamp], [FacilityId], [MenuId], [ModuleId], [PerformedBy], [ReferenceNo])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT [Id]
+FROM [tbl_EventLog]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();
+2025-11-18 17:39:26.876 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_MM_UserLoginLog] ([IpAddress], [LoginDateTime], [UserId])
+VALUES (@p0, @p1, @p2);
+SELECT [LoginId]
+FROM [tbl_MM_UserLoginLog]
+WHERE @@ROWCOUNT = 1 AND [LoginId] = scope_identity();
+2025-11-18 17:39:26.949 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType25`14[[<>f__AnonymousType26`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], WebAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 17:39:26.977 +05:30 [INF] Executed action WebAPI.Controllers.Common.LoginController.Login (WebAPI) in 8702.306ms
+2025-11-18 17:39:26.979 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.Common.LoginController.Login (WebAPI)'
+2025-11-18 17:39:26.982 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Login/Login application/json-patch+json 125 - 200 677 application/json;+charset=utf-8 8936.1636ms
+2025-11-18 17:49:45.770 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule/6 - -
+2025-11-18 17:49:45.790 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetScheduleById (WebAPI)'
+2025-11-18 17:49:45.798 +05:30 [INF] Route matched with {action = "GetScheduleById", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetScheduleById(Int64) on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-11-18 17:49:45.855 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:49:45.893 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[accreditation_body], [t].[created_at], [t].[created_by], [t].[edition], [t].[has_chapters], [t].[has_section], [t].[has_standards], [t].[isactive], [t].[Isdeleted], [t].[main_category_id], [t].[name], [t].[requires_metrics], [t].[status], [t].[sub_category_id], [t].[type], [t].[updated_at], [t].[updated_by], [t].[version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE ([a].[AuditScheduleId] = @__id_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-18 17:49:45.967 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-18 17:49:45.973 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetScheduleById (WebAPI) in 172.6349ms
+2025-11-18 17:49:45.975 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetScheduleById (WebAPI)'
+2025-11-18 17:49:45.976 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule/6 - - - 200 272 application/json;+charset=utf-8 206.8354ms
+2025-11-18 17:51:01.282 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:51:01.307 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:52:01.778 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:52:01.798 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:53:02.805 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:53:03.082 +05:30 [INF] Executed DbCommand (274ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:54:03.374 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:54:03.401 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:55:04.034 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:55:04.053 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:56:05.375 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:56:05.446 +05:30 [INF] Executed DbCommand (69ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:56:55.448 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-18 17:56:55.534 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-18 17:56:56.315 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-18 17:56:57.123 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-18 17:56:57.124 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-18 17:56:57.132 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-18 17:56:57.134 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2025-11-18 17:56:57.135 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-18 17:56:57.148 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-18 17:56:57.151 +05:30 [INF] Hosting environment: Development
+2025-11-18 17:56:57.152 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-18 17:56:57.298 +05:30 [INF] Server nikhil:46968:32cd751b successfully announced in 153.1551 ms
+2025-11-18 17:56:57.302 +05:30 [INF] Server nikhil:46968:32cd751b is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 17:56:57.312 +05:30 [INF] Server nikhil:46968:32cd751b all the dispatchers started
+2025-11-18 17:58:12.756 +05:30 [WRN] Navigations 'AM_Standard.requirement' and 'Requirement.Standards' were separated into two relationships since the [ForeignKey] attribute was specified on navigations on both sides.
+2025-11-18 17:58:13.005 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-18 17:58:13.213 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:58:14.656 +05:30 [INF] Executed DbCommand (1,156ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 17:59:11.606 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 17:59:11.939 +05:30 [INF] Executed DbCommand (329ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:01:57.350 +05:30 [INF] 1 servers were removed due to timeout
+2025-11-18 18:02:15.089 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:02:15.174 +05:30 [INF] Executed DbCommand (80ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:04:01.570 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:04:01.589 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:06:02.734 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:06:02.753 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:09:15.754 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=16; handshake=14985; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParser.ConsumePreLoginHandshake(SqlConnectionEncryptOption encrypt, Boolean trustServerCert, Boolean integratedSecurity, Boolean& marsCapable, Boolean& fedAuthRequired, Boolean tlsFirst)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:7ee3f20e-74e3-4f89-a72e-48aa164a42e7
+Error Number:-2,State:0,Class:11
+2025-11-18 18:09:19.743 +05:30 [ERR] Execution DelayedJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:09
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=16; handshake=14985; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 816
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 66
+   at Hangfire.Server.DelayedJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 426
+   at Hangfire.Server.DelayedJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 142
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:7ee3f20e-74e3-4f89-a72e-48aa164a42e7
+Error Number:-2,State:0,Class:11
+2025-11-18 18:09:41.651 +05:30 [ERR] Execution RecurringJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=15; handshake=14998; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 816
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 66
+   at Hangfire.Server.RecurringJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 439
+   at Hangfire.Server.RecurringJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 170
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:fe88dbc3-987a-4389-b9ef-2491261eb03b
+Error Number:-2,State:0,Class:11
+2025-11-18 18:09:41.659 +05:30 [ERR] Execution Worker is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=15; handshake=14998; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerJobQueue.FetchJob(String[] queues) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 169
+   at Hangfire.SqlServer.SqlServerJobQueue.DequeueUsingSlidingInvisibilityTimeout(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 98
+   at Hangfire.SqlServer.SqlServerJobQueue.Dequeue(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 67
+   at Hangfire.SqlServer.SqlServerConnection.FetchNextJob(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 81
+   at Hangfire.Server.Worker.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\Worker.cs:line 107
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:fe88dbc3-987a-4389-b9ef-2491261eb03b
+Error Number:-2,State:0,Class:11
+2025-11-18 18:09:45.784 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=15; handshake=14998; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:fe88dbc3-987a-4389-b9ef-2491261eb03b
+Error Number:-2,State:0,Class:11
+2025-11-18 18:10:15.799 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=43; handshake=14962; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:63805198-690d-46eb-9553-7ba143052c67
+Error Number:-2,State:0,Class:11
+2025-11-18 18:10:45.818 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=17; handshake=14983; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:09086237-0c50-4624-bf55-8d0c63e817e5
+Error Number:-2,State:0,Class:11
+2025-11-18 18:11:17.688 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=16; handshake=14990; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:82a6350b-1670-4c1c-8e5f-e732c6949ca0
+Error Number:-2,State:0,Class:11
+2025-11-18 18:12:17.744 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+System.InvalidOperationException: Timeout expired.  The timeout period elapsed prior to obtaining a connection from the pool.  This may have occurred because all pooled connections were in use and max pool size was reached.
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+2025-11-18 18:12:28.794 +05:30 [ERR] Execution CountersAggregator is in the Failed state now due to an exception, execution will be retried in no more than 00:00:09
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TResult](DbConnection dedicatedConnection, Func`3 action) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 279
+   at Hangfire.SqlServer.CountersAggregator.ExecuteCore(SqlServerStorage storage, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\CountersAggregator.cs:line 70
+   at Hangfire.SqlServer.CountersAggregator.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\CountersAggregator.cs:line 54
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+2025-11-18 18:12:50.831 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-18 18:12:50.831 +05:30 [ERR] Execution ServerWatchdog is in the Failed state now due to an exception, execution will be retried in no more than 00:00:09
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.RemoveTimedOutServers(TimeSpan timeOut) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 574
+   at Hangfire.Server.ServerWatchdog.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerWatchdog.cs:line 44
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-18 18:13:20.917 +05:30 [INF] Server nikhil:46968:32cd751b is now able to continue sending heartbeats
+2025-11-18 18:13:43.998 +05:30 [INF] Execution RecurringJobScheduler recovered from the Failed state after 00:04:02.3393493 and is in the Running state now
+2025-11-18 18:13:44.467 +05:30 [INF] Execution DelayedJobScheduler recovered from the Failed state after 00:04:24.7172860 and is in the Running state now
+2025-11-18 18:14:07.011 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:14:07.269 +05:30 [INF] Executed DbCommand (255ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:14:08.049 +05:30 [INF] Execution Worker recovered from the Failed state after 00:04:26.3818776 and is in the Running state now
+2025-11-18 18:16:06.250 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:16:06.279 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:18:07.341 +05:30 [INF] Execution CountersAggregator recovered from the Failed state after 00:05:38.5402470 and is in the Running state now
+2025-11-18 18:18:16.147 +05:30 [INF] Execution ServerWatchdog recovered from the Failed state after 00:05:25.3001563 and is in the Running state now
+2025-11-18 18:20:08.378 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:20:08.401 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:30:02.215 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:30:02.277 +05:30 [INF] Executed DbCommand (57ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:33:03.745 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:33:03.764 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:35:05.186 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:35:05.208 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:37:06.246 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:37:06.268 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:38:06.786 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:38:06.804 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:40:08.067 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:40:08.089 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:44:10.141 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 18:44:10.162 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 18:48:32.340 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=50; handshake=14952; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:a1c1585a-907d-4899-a983-943388c66f9d
+Error Number:-2,State:0,Class:11
+2025-11-18 18:48:32.356 +05:30 [ERR] Execution ServerWatchdog is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=50; handshake=14952; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParser.ConsumePreLoginHandshake(SqlConnectionEncryptOption encrypt, Boolean trustServerCert, Boolean integratedSecurity, Boolean& marsCapable, Boolean& fedAuthRequired, Boolean tlsFirst)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.RemoveTimedOutServers(TimeSpan timeOut) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 574
+   at Hangfire.Server.ServerWatchdog.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerWatchdog.cs:line 44
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:a1c1585a-907d-4899-a983-943388c66f9d
+Error Number:-2,State:0,Class:11
+2025-11-18 18:48:40.971 +05:30 [ERR] Execution RecurringJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryPrepareBuffer()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadByte(Byte& value)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Hangfire.SqlServer.SqlServerDistributedLock.Acquire(DbConnection connection, String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerDistributedLock.cs:line 203
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 816
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 66
+   at Hangfire.Server.RecurringJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 439
+   at Hangfire.Server.RecurringJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 170
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:cd6e43dd-d5a6-44b2-9a5b-c2548d29aaed
+Error Number:-2,State:0,Class:11
+2025-11-18 18:49:00.404 +05:30 [ERR] Execution Worker is in the Failed state now due to an exception, execution will be retried in no more than 00:05:00
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=17; handshake=14992; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerJobQueue.FetchJob(String[] queues) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 169
+   at Hangfire.SqlServer.SqlServerJobQueue.DequeueUsingSlidingInvisibilityTimeout(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 98
+   at Hangfire.SqlServer.SqlServerJobQueue.Dequeue(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 63
+   at Hangfire.SqlServer.SqlServerConnection.FetchNextJob(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 81
+   at Hangfire.Server.Worker.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\Worker.cs:line 196
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:a802664c-c4ab-4ebb-9124-f7e023a63874
+Error Number:-2,State:0,Class:11
+2025-11-18 18:49:02.355 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=17; handshake=14992; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:a802664c-c4ab-4ebb-9124-f7e023a63874
+Error Number:-2,State:0,Class:11
+2025-11-18 18:49:04.923 +05:30 [ERR] Execution DelayedJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+Microsoft.Data.SqlClient.SqlException (0x80131904): Execution Timeout Expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TrySetMetaData(_SqlMetaDataSet metaData, Boolean moreInfo)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1165
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1184
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at Hangfire.SqlServer.SqlServerConnection.<>c.<GetFirstByLowestScoreFromSet>b__18_0(SqlServerStorage storage, DbConnection connection, KeyValuePair`2 pair) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 412
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.GetFirstByLowestScoreFromSet(String key, Double fromScore, Double toScore, Int32 count) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 408
+   at Hangfire.Server.DelayedJobScheduler.<>c__DisplayClass27_0.<EnqueueNextScheduledJobs>b__0(IStorageConnection connection) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 178
+   at Hangfire.Server.DelayedJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 426
+   at Hangfire.Server.DelayedJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 142
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:a0268226-92ae-48c1-a4f3-52da5673fddc
+Error Number:-2,State:0,Class:11
+2025-11-18 18:49:36.355 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=16; handshake=14990; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:8ed4ccc0-e38f-40e2-8fa9-67e55b2953ed
+Error Number:-2,State:0,Class:11
+2025-11-18 18:50:06.377 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=16; handshake=14990; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:8ed4ccc0-e38f-40e2-8fa9-67e55b2953ed
+Error Number:-2,State:0,Class:11
+2025-11-18 18:50:36.394 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=19; handshake=14993; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:6c23438d-e3e9-44fa-8114-c3374adcc038
+Error Number:-2,State:0,Class:11
+2025-11-18 18:51:06.405 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=19; handshake=14993; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:6c23438d-e3e9-44fa-8114-c3374adcc038
+Error Number:-2,State:0,Class:11
+2025-11-18 18:51:51.479 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=15045; handshake=0; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParser.ConsumePreLoginHandshake(SqlConnectionEncryptOption encrypt, Boolean trustServerCert, Boolean integratedSecurity, Boolean& marsCapable, Boolean& fedAuthRequired, Boolean tlsFirst)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:44796cb9-2077-4904-8fa4-771b4466ba75
+Error Number:-2,State:0,Class:11
+2025-11-18 18:52:21.510 +05:30 [WRN] Server nikhil:46968:32cd751b encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed while attempting to consume the pre-login handshake acknowledgement.  This could be because the pre-login handshake failed or the server was unable to respond back in time.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=15045; handshake=0; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 546
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 86
+ClientConnectionId:44796cb9-2077-4904-8fa4-771b4466ba75
+Error Number:-2,State:0,Class:11
+2025-11-18 18:52:28.057 +05:30 [INF] Execution RecurringJobScheduler recovered from the Failed state after 00:03:47.0561779 and is in the Running state now
+2025-11-18 18:52:52.514 +05:30 [INF] Server nikhil:46968:32cd751b is now able to continue sending heartbeats
+2025-11-18 18:54:06.499 +05:30 [INF] Execution DelayedJobScheduler recovered from the Failed state after 00:05:01.5623365 and is in the Running state now
+2025-11-18 18:58:46.522 +05:30 [INF] Execution ServerWatchdog recovered from the Failed state after 00:10:14.1514765 and is in the Running state now
+2025-11-18 19:00:05.885 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:00:05.917 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 19:00:06.079 +05:30 [INF] Execution Worker recovered from the Failed state after 00:11:05.6668016 and is in the Running state now
+2025-11-18 19:01:06.569 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:01:06.596 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 19:07:03.851 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:07:03.890 +05:30 [INF] Executed DbCommand (35ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-18 19:21:59.390 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-18 19:21:59.462 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-18 19:22:00.357 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-18 19:22:01.377 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-18 19:22:01.378 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-18 19:22:01.387 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-18 19:22:01.389 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2025-11-18 19:22:01.391 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-18 19:22:01.413 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-18 19:22:01.416 +05:30 [INF] Hosting environment: Development
+2025-11-18 19:22:01.417 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-18 19:22:01.573 +05:30 [INF] Server nikhil:52212:6441bf93 successfully announced in 164.6883 ms
+2025-11-18 19:22:01.578 +05:30 [INF] Server nikhil:52212:6441bf93 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 19:22:01.611 +05:30 [INF] Server nikhil:52212:6441bf93 all the dispatchers started
+2025-11-18 19:22:03.695 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-18 19:22:03.958 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:22:04.413 +05:30 [INF] Executed DbCommand (51ms) [Parameters=[@__date_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[OccurrenceId], [t].[AuditScheduleId], [t].[CreatedAt], [t].[IcalUid], [t].[IsDeleted], [t].[IsInviteSent], [t].[OccurrenceEnd], [t].[OccurrenceStart], [t].[OccurrenceStatus], [t].[UpdatedAt], [t0].[AuditScheduleId], [t0].[AttachmentReferences], [t0].[AuditEndDate], [t0].[AuditFrequency], [t0].[AuditName], [t0].[AuditStartDate], [t0].[AuditStatus], [t0].[CreatedAt], [t0].[CreatedBy], [t0].[DepartmentIds], [t0].[FacilityIds], [t0].[IcalUid], [t0].[IsDeleted], [t0].[ReminderDaysBefore], [t0].[ReportingDeadline], [t0].[TeamLeadUserId], [t0].[TemplateId], [t0].[TemplateType], [t0].[UpdatedAt], [t0].[UpdatedBy]
+FROM [Ahuser].[tbl_Nov_AuditScheduleOccurrence] AS [t]
+INNER JOIN [Ahuser].[tbl_Nov_AuditSchedule] AS [t0] ON [t].[AuditScheduleId] = [t0].[AuditScheduleId]
+WHERE ((CONVERT(date, [t].[OccurrenceStart]) = @__date_Date_0) AND ([t].[IsDeleted] = CAST(0 AS bit))) AND (([t0].[AuditStatus] <> N'Cancelled') OR [t0].[AuditStatus] IS NULL)
+2025-11-18 19:23:02.991 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:23:03.016 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__date_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[OccurrenceId], [t].[AuditScheduleId], [t].[CreatedAt], [t].[IcalUid], [t].[IsDeleted], [t].[IsInviteSent], [t].[OccurrenceEnd], [t].[OccurrenceStart], [t].[OccurrenceStatus], [t].[UpdatedAt], [t0].[AuditScheduleId], [t0].[AttachmentReferences], [t0].[AuditEndDate], [t0].[AuditFrequency], [t0].[AuditName], [t0].[AuditStartDate], [t0].[AuditStatus], [t0].[CreatedAt], [t0].[CreatedBy], [t0].[DepartmentIds], [t0].[FacilityIds], [t0].[IcalUid], [t0].[IsDeleted], [t0].[ReminderDaysBefore], [t0].[ReportingDeadline], [t0].[TeamLeadUserId], [t0].[TemplateId], [t0].[TemplateType], [t0].[UpdatedAt], [t0].[UpdatedBy]
+FROM [Ahuser].[tbl_Nov_AuditScheduleOccurrence] AS [t]
+INNER JOIN [Ahuser].[tbl_Nov_AuditSchedule] AS [t0] ON [t].[AuditScheduleId] = [t0].[AuditScheduleId]
+WHERE ((CONVERT(date, [t].[OccurrenceStart]) = @__date_Date_0) AND ([t].[IsDeleted] = CAST(0 AS bit))) AND (([t0].[AuditStatus] <> N'Cancelled') OR [t0].[AuditStatus] IS NULL)
+2025-11-18 19:27:01.630 +05:30 [INF] 1 servers were removed due to timeout
+2025-11-18 19:32:06.775 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:32:06.796 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__date_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[OccurrenceId], [t].[AuditScheduleId], [t].[CreatedAt], [t].[IcalUid], [t].[IsDeleted], [t].[IsInviteSent], [t].[OccurrenceEnd], [t].[OccurrenceStart], [t].[OccurrenceStatus], [t].[UpdatedAt], [t0].[AuditScheduleId], [t0].[AttachmentReferences], [t0].[AuditEndDate], [t0].[AuditFrequency], [t0].[AuditName], [t0].[AuditStartDate], [t0].[AuditStatus], [t0].[CreatedAt], [t0].[CreatedBy], [t0].[DepartmentIds], [t0].[FacilityIds], [t0].[IcalUid], [t0].[IsDeleted], [t0].[ReminderDaysBefore], [t0].[ReportingDeadline], [t0].[TeamLeadUserId], [t0].[TemplateId], [t0].[TemplateType], [t0].[UpdatedAt], [t0].[UpdatedBy]
+FROM [Ahuser].[tbl_Nov_AuditScheduleOccurrence] AS [t]
+INNER JOIN [Ahuser].[tbl_Nov_AuditSchedule] AS [t0] ON [t].[AuditScheduleId] = [t0].[AuditScheduleId]
+WHERE ((CONVERT(date, [t].[OccurrenceStart]) = @__date_Date_0) AND ([t].[IsDeleted] = CAST(0 AS bit))) AND (([t0].[AuditStatus] <> N'Cancelled') OR [t0].[AuditStatus] IS NULL)
+2025-11-18 19:46:57.009 +05:30 [WRN] Server nikhil:52212:6441bf93 encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A transport-level error has occurred when receiving results from the server. (provider: Session Provider, error: 19 - Physical connection is not usable)
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryPrepareBuffer()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadByte(Byte& value)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 2975
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 656
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 527
+   at Hangfire.SqlServer.SqlServerConnection.<>c.<Heartbeat>b__23_0(SqlServerStorage storage, DbConnection connection, String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 553
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 292
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:2a52e32e-4506-4fbb-bcae-43660b2f92a2
+Error Number:-1,State:0,Class:20
+2025-11-18 19:47:13.384 +05:30 [INF] Execution DelayedJobScheduler recovered from the Faulted state after 00:00:16.1033600 and is in the Running state now
+2025-11-18 19:47:27.054 +05:30 [WRN] Server nikhil:52212:6441bf93 was considered dead by other servers, restarting...
+2025-11-18 19:47:27.056 +05:30 [INF] Server nikhil:52212:6441bf93 caught restart signal...
+2025-11-18 19:47:27.059 +05:30 [WRN] Server nikhil:52212:6441bf93 stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-18 19:47:27.079 +05:30 [INF] Server nikhil:52212:6441bf93 successfully reported itself as stopped in 16.6984 ms
+2025-11-18 19:47:27.081 +05:30 [INF] Server nikhil:52212:6441bf93 has been stopped in total 22.433 ms
+2025-11-18 19:47:27.105 +05:30 [INF] Server nikhil:52212:d82008b3 successfully announced in 22.3134 ms
+2025-11-18 19:47:27.106 +05:30 [INF] Server nikhil:52212:d82008b3 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 19:47:27.114 +05:30 [INF] Server nikhil:52212:d82008b3 all the dispatchers started
+2025-11-18 19:52:19.093 +05:30 [INF] Execution RecurringJobScheduler recovered from the Faulted state after 00:00:16.3800054 and is in the Running state now
+2025-11-18 19:52:19.215 +05:30 [INF] Execution DelayedJobScheduler recovered from the Faulted state after 00:00:16.0903374 and is in the Running state now
+2025-11-18 19:53:04.857 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 19:53:04.886 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__date_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[OccurrenceId], [t].[AuditScheduleId], [t].[CreatedAt], [t].[IcalUid], [t].[IsDeleted], [t].[IsInviteSent], [t].[OccurrenceEnd], [t].[OccurrenceStart], [t].[OccurrenceStatus], [t].[UpdatedAt], [t0].[AuditScheduleId], [t0].[AttachmentReferences], [t0].[AuditEndDate], [t0].[AuditFrequency], [t0].[AuditName], [t0].[AuditStartDate], [t0].[AuditStatus], [t0].[CreatedAt], [t0].[CreatedBy], [t0].[DepartmentIds], [t0].[FacilityIds], [t0].[IcalUid], [t0].[IsDeleted], [t0].[ReminderDaysBefore], [t0].[ReportingDeadline], [t0].[TeamLeadUserId], [t0].[TemplateId], [t0].[TemplateType], [t0].[UpdatedAt], [t0].[UpdatedBy]
+FROM [Ahuser].[tbl_Nov_AuditScheduleOccurrence] AS [t]
+INNER JOIN [Ahuser].[tbl_Nov_AuditSchedule] AS [t0] ON [t].[AuditScheduleId] = [t0].[AuditScheduleId]
+WHERE ((CONVERT(date, [t].[OccurrenceStart]) = @__date_Date_0) AND ([t].[IsDeleted] = CAST(0 AS bit))) AND (([t0].[AuditStatus] <> N'Cancelled') OR [t0].[AuditStatus] IS NULL)
+2025-11-18 19:53:05.022 +05:30 [INF] Execution Worker recovered from the Faulted state after 00:00:54.3349399 and is in the Running state now
+2025-11-18 20:20:44.070 +05:30 [WRN] Server nikhil:52212:d82008b3 was considered dead by other servers, restarting...
+2025-11-18 20:20:44.071 +05:30 [INF] Server nikhil:52212:d82008b3 caught restart signal...
+2025-11-18 20:20:44.073 +05:30 [WRN] Server nikhil:52212:d82008b3 stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-18 20:20:44.090 +05:30 [INF] Server nikhil:52212:d82008b3 successfully reported itself as stopped in 15.1635 ms
+2025-11-18 20:20:44.091 +05:30 [INF] Server nikhil:52212:d82008b3 has been stopped in total 18.4348 ms
+2025-11-18 20:20:44.109 +05:30 [INF] Server nikhil:52212:820f5fa2 successfully announced in 16.5231 ms
+2025-11-18 20:20:44.111 +05:30 [INF] Server nikhil:52212:820f5fa2 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 20:20:44.119 +05:30 [INF] Server nikhil:52212:820f5fa2 all the dispatchers started
+2025-11-18 23:21:46.197 +05:30 [WRN] Server nikhil:52212:820f5fa2 was considered dead by other servers, restarting...
+2025-11-18 23:21:46.203 +05:30 [INF] Server nikhil:52212:820f5fa2 caught restart signal...
+2025-11-18 23:21:46.207 +05:30 [WRN] Server nikhil:52212:820f5fa2 stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-18 23:21:46.375 +05:30 [INF] Server nikhil:52212:820f5fa2 successfully reported itself as stopped in 155.286 ms
+2025-11-18 23:21:46.377 +05:30 [INF] Server nikhil:52212:820f5fa2 has been stopped in total 170.6597 ms
+2025-11-18 23:21:46.422 +05:30 [INF] Server nikhil:52212:19189665 successfully announced in 43.4805 ms
+2025-11-18 23:21:46.424 +05:30 [INF] Server nikhil:52212:19189665 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-18 23:21:46.436 +05:30 [INF] Server nikhil:52212:19189665 all the dispatchers started
+2025-11-18 23:21:46.455 +05:30 [INF] 1 servers were removed due to timeout
+2025-11-18 23:21:47.306 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-18 23:21:47.364 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[@__date_Date_0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[OccurrenceId], [t].[AuditScheduleId], [t].[CreatedAt], [t].[IcalUid], [t].[IsDeleted], [t].[IsInviteSent], [t].[OccurrenceEnd], [t].[OccurrenceStart], [t].[OccurrenceStatus], [t].[UpdatedAt], [t0].[AuditScheduleId], [t0].[AttachmentReferences], [t0].[AuditEndDate], [t0].[AuditFrequency], [t0].[AuditName], [t0].[AuditStartDate], [t0].[AuditStatus], [t0].[CreatedAt], [t0].[CreatedBy], [t0].[DepartmentIds], [t0].[FacilityIds], [t0].[IcalUid], [t0].[IsDeleted], [t0].[ReminderDaysBefore], [t0].[ReportingDeadline], [t0].[TeamLeadUserId], [t0].[TemplateId], [t0].[TemplateType], [t0].[UpdatedAt], [t0].[UpdatedBy]
+FROM [Ahuser].[tbl_Nov_AuditScheduleOccurrence] AS [t]
+INNER JOIN [Ahuser].[tbl_Nov_AuditSchedule] AS [t0] ON [t].[AuditScheduleId] = [t0].[AuditScheduleId]
+WHERE ((CONVERT(date, [t].[OccurrenceStart]) = @__date_Date_0) AND ([t].[IsDeleted] = CAST(0 AS bit))) AND (([t0].[AuditStatus] <> N'Cancelled') OR [t0].[AuditStatus] IS NULL)

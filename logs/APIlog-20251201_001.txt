@@ -1,0 +1,10 @@
+2025-12-01 19:17:23.685 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-01 19:17:26.000 +05:30 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-12-01 19:17:26.007 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-12-01 19:17:26.012 +05:30 [INF] Application is shutting down...

@@ -1,0 +1,602 @@
+2025-12-03 16:18:34.186 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-03 16:18:37.477 +05:30 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-12-03 16:18:37.485 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-12-03 16:18:37.490 +05:30 [INF] Application is shutting down...
+2025-12-03 16:19:42.885 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-03 16:19:45.124 +05:30 [INF] Now listening on: https://localhost:5001
+2025-12-03 16:19:45.127 +05:30 [INF] Now listening on: http://localhost:5000
+2025-12-03 16:19:45.138 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-03 16:19:45.142 +05:30 [INF] Hosting environment: Development
+2025-12-03 16:19:45.145 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-12-03 16:20:07.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule - -
+2025-12-03 16:20:07.884 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:20:07.943 +05:30 [INF] Route matched with {action = "GetAllSchedules", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllSchedules() on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:20:07.995 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-12-03 16:20:08.291 +05:30 [INF] Hangfire SQL objects installed.
+2025-12-03 16:20:10.277 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-03 16:20:10.282 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-03 16:20:10.786 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:20:11.476 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE [a].[IsActive] = CAST(1 AS bit)
+ORDER BY [a].[CreatedAt] DESC
+2025-12-03 16:20:11.818 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:20:12.018 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI) in 4061.5954ms
+2025-12-03 16:20:12.023 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:20:12.043 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule - - - 200 10320 application/json;+charset=utf-8 4427.2420ms
+2025-12-03 16:21:18.410 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditSchedule/69/assignment-with-team application/json-patch+json 195
+2025-12-03 16:21:18.454 +05:30 [INF] CORS policy execution successful.
+2025-12-03 16:21:18.459 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:21:18.491 +05:30 [INF] Route matched with {action = "SaveAssignmentWithTeam", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] SaveAssignmentWithTeam(Int64, System.Collections.Generic.List`1[WebAPI.Models.AuditModule.ScheduleAssignmentWithTeamRequest]) on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:21:18.587 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-03 16:21:18.659 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI) in 163.2483ms
+2025-12-03 16:21:18.681 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:21:18.686 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditSchedule/69/assignment-with-team application/json-patch+json 195 - 400 895 application/problem+json;+charset=utf-8 276.2728ms
+2025-12-03 16:25:01.172 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditSchedule/69/assignment-with-team application/json-patch+json 225
+2025-12-03 16:25:01.196 +05:30 [INF] CORS policy execution successful.
+2025-12-03 16:25:01.202 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:25:01.205 +05:30 [INF] Route matched with {action = "SaveAssignmentWithTeam", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] SaveAssignmentWithTeam(Int64, System.Collections.Generic.List`1[WebAPI.Models.AuditModule.ScheduleAssignmentWithTeamRequest]) on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:25:01.294 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:25:01.410 +05:30 [INF] Executed DbCommand (54ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE ([a].[AuditScheduleId] = @__id_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:25:01.484 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+ORDER BY [a].[OccurrenceStart]
+2025-12-03 16:25:01.559 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignmentId], [a].[AssignedAt], [a].[AssignmentStatus], [a].[AuditScheduleId], [a].[ChapterId], [a].[OccurrenceId], [a].[SectionId]
+FROM [Ahuser].[AM_ScheduleAssignment_1] AS [a]
+WHERE [a].[AuditScheduleId] = @__auditScheduleId_0
+2025-12-03 16:25:01.924 +05:30 [INF] Executed DbCommand (85ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (DbType = Int64), @p2='?' (DbType = Int64), @p3='?' (DbType = Int64), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (DbType = Int64), @p7='?' (DbType = Int64), @p8='?' (DbType = Int64), @p9='?' (DbType = Int64), @p10='?' (DbType = Int64), @p11='?' (DbType = Int64), @p12='?' (DbType = Int64), @p13='?' (DbType = Int64), @p14='?' (DbType = Int64), @p15='?' (DbType = Int64), @p16='?' (DbType = Int64), @p17='?' (DbType = Int64), @p18='?' (DbType = Int64), @p19='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p0;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p1;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p2;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p3;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p4;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p5;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p6;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p7;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p8;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p9;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p10;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p11;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p12;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p13;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p14;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p15;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p16;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p17;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p18;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p19;
+SELECT @@ROWCOUNT;
+2025-12-03 16:25:02.067 +05:30 [INF] Executed DbCommand (45ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:25:02.172 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@p1='?' (DbType = Int64), @p0='?' (DbType = Boolean), @p3='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p5='?' (DbType = Int64), @p4='?' (DbType = Boolean), @p7='?' (DbType = Int64), @p6='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p0
+WHERE [AssignedUserId] = @p1;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p2
+WHERE [AssignedUserId] = @p3;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p4
+WHERE [AssignedUserId] = @p5;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p6
+WHERE [AssignedUserId] = @p7;
+SELECT @@ROWCOUNT;
+2025-12-03 16:25:02.332 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (DbType = Int64), @p9='?' (Size = 4000), @p10='?' (DbType = Int64), @p11='?' (Size = 4000), @p12='?' (DbType = DateTime2), @p13='?' (Size = 4000), @p14='?' (DbType = Int64), @p15='?' (Size = 4000), @p16='?' (DbType = Int64), @p17='?' (Size = 4000), @p18='?' (DbType = DateTime2), @p19='?' (Size = 4000), @p20='?' (DbType = Int64), @p21='?' (Size = 4000), @p22='?' (DbType = Int64), @p23='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+DECLARE @inserted0 TABLE ([AssignmentId] bigint, [_Position] [int]);
+MERGE [Ahuser].[AM_ScheduleAssignment_1] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, 0),
+(@p6, @p7, @p8, @p9, @p10, @p11, 1),
+(@p12, @p13, @p14, @p15, @p16, @p17, 2),
+(@p18, @p19, @p20, @p21, @p22, @p23, 3)) AS i ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (i.[AssignedAt], i.[AssignmentStatus], i.[AuditScheduleId], i.[ChapterId], i.[OccurrenceId], i.[SectionId])
+OUTPUT INSERTED.[AssignmentId], i._Position
+INTO @inserted0;
+
+SELECT [i].[AssignmentId] FROM @inserted0 i
+ORDER BY [i].[_Position];
+2025-12-03 16:25:02.483 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:25:02.520 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:25:02.530 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI) in 1320.0537ms
+2025-12-03 16:25:02.534 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:25:02.537 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditSchedule/69/assignment-with-team application/json-patch+json 225 - 200 824 application/json;+charset=utf-8 1364.8579ms
+2025-12-03 16:28:20.425 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditExecution/reassignAudit?auditId=69&remark=Hello%20guys%20Yaha%20pawary%20ho%20rahi%20hai application/json-patch+json 195
+2025-12-03 16:28:20.428 +05:30 [INF] CORS policy execution successful.
+2025-12-03 16:28:20.429 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI)'
+2025-12-03 16:28:20.441 +05:30 [INF] Route matched with {action = "ReassignAudit", controller = "AuditExecution"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ReassignAudit(Int64, WebAPI.Models.AuditModule.ScheduleAssignmentWithTeamRequest, System.String) on controller WebAPI.Controllers.AuditModule.AuditExecutionController (WebAPI).
+2025-12-03 16:28:20.578 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:28:20.622 +05:30 [INF] Executed DbCommand (34ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE ([a].[AuditScheduleId] = @__id_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:20.646 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+ORDER BY [a].[OccurrenceStart]
+2025-12-03 16:28:20.732 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:20.768 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:20.809 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:20.829 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@p7='?' (DbType = Int64), @p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [AssignmentIds] = @p0, [AuditScheduleId] = @p1, [IsActive] = @p2, [IsLead] = @p3, [OccurrenceId] = @p4, [UserId] = @p5, [UserRole] = @p6
+WHERE [AssignedUserId] = @p7;
+SELECT @@ROWCOUNT;
+2025-12-03 16:28:20.837 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:20.855 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:28:20.863 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:20.881 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:28:21.029 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.057 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:28:21.101 +05:30 [INF] Executed DbCommand (36ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.124 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.130 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.148 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:28:21.154 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.172 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:28:21.178 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.202 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:28:21.229 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.253 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.259 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.283 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:28:21.291 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.331 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:28:21.339 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.386 +05:30 [INF] Executed DbCommand (45ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:28:21.408 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.429 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:28:21.438 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.455 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:28:21.461 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.481 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:28:21.490 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:28:21.511 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:28:21.554 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:28:21.559 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI) in 1112.9029ms
+2025-12-03 16:28:21.562 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI)'
+2025-12-03 16:28:21.565 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditExecution/reassignAudit?auditId=69&remark=Hello%20guys%20Yaha%20pawary%20ho%20rahi%20hai application/json-patch+json 195 - 200 111 application/json;+charset=utf-8 1139.6848ms
+2025-12-03 16:29:41.857 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule - -
+2025-12-03 16:29:41.860 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:29:41.863 +05:30 [INF] Route matched with {action = "GetAllSchedules", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllSchedules() on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:29:41.872 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:29:41.936 +05:30 [INF] Executed DbCommand (58ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE [a].[IsActive] = CAST(1 AS bit)
+ORDER BY [a].[CreatedAt] DESC
+2025-12-03 16:29:41.947 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:29:41.954 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI) in 84.9599ms
+2025-12-03 16:29:41.959 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:29:41.961 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule - - - 200 10320 application/json;+charset=utf-8 103.9205ms
+2025-12-03 16:30:37.845 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-12-03 16:30:38.006 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 161.2514ms
+2025-12-03 16:30:38.449 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-12-03 16:30:39.086 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 636.4871ms
+2025-12-03 16:32:11.015 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule - -
+2025-12-03 16:32:11.018 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:32:11.020 +05:30 [INF] Route matched with {action = "GetAllSchedules", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllSchedules() on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:32:11.028 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:32:11.066 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE [a].[IsActive] = CAST(1 AS bit)
+ORDER BY [a].[CreatedAt] DESC
+2025-12-03 16:32:11.074 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:32:11.080 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI) in 54.7184ms
+2025-12-03 16:32:11.084 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-12-03 16:32:11.089 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule - - - 200 10320 application/json;+charset=utf-8 74.1543ms
+2025-12-03 16:38:00.124 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-03 16:38:02.539 +05:30 [INF] Now listening on: https://localhost:5001
+2025-12-03 16:38:02.541 +05:30 [INF] Now listening on: http://localhost:5000
+2025-12-03 16:38:02.554 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-03 16:38:02.558 +05:30 [INF] Hosting environment: Development
+2025-12-03 16:38:02.561 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-12-03 16:39:49.235 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditSchedule/67/assignment-with-team application/json-patch+json 225
+2025-12-03 16:39:49.405 +05:30 [INF] CORS policy execution successful.
+2025-12-03 16:39:49.464 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:39:49.532 +05:30 [INF] Route matched with {action = "SaveAssignmentWithTeam", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] SaveAssignmentWithTeam(Int64, System.Collections.Generic.List`1[WebAPI.Models.AuditModule.ScheduleAssignmentWithTeamRequest]) on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-12-03 16:39:49.570 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-12-03 16:39:49.844 +05:30 [INF] Hangfire SQL objects installed.
+2025-12-03 16:39:51.910 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-03 16:39:51.915 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-03 16:39:52.382 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:39:53.102 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE ([a].[AuditScheduleId] = @__id_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:39:53.458 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+ORDER BY [a].[OccurrenceStart]
+2025-12-03 16:39:53.526 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignmentId], [a].[AssignedAt], [a].[AssignmentStatus], [a].[AuditScheduleId], [a].[ChapterId], [a].[OccurrenceId], [a].[SectionId]
+FROM [Ahuser].[AM_ScheduleAssignment_1] AS [a]
+WHERE [a].[AuditScheduleId] = @__auditScheduleId_0
+2025-12-03 16:39:53.879 +05:30 [INF] Executed DbCommand (66ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (DbType = Int64), @p2='?' (DbType = Int64), @p3='?' (DbType = Int64), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p0;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p1;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p2;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p3;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p4;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p5;
+SELECT @@ROWCOUNT;
+
+DELETE FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE [AssignmentId] = @p6;
+SELECT @@ROWCOUNT;
+2025-12-03 16:39:53.997 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:39:54.089 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@p1='?' (DbType = Int64), @p0='?' (DbType = Boolean), @p3='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p5='?' (DbType = Int64), @p4='?' (DbType = Boolean), @p7='?' (DbType = Int64), @p6='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p0
+WHERE [AssignedUserId] = @p1;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p2
+WHERE [AssignedUserId] = @p3;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p4
+WHERE [AssignedUserId] = @p5;
+SELECT @@ROWCOUNT;
+
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [IsActive] = @p6
+WHERE [AssignedUserId] = @p7;
+SELECT @@ROWCOUNT;
+2025-12-03 16:39:54.216 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (DbType = Int64), @p9='?' (Size = 4000), @p10='?' (DbType = Int64), @p11='?' (Size = 4000), @p12='?' (DbType = DateTime2), @p13='?' (Size = 4000), @p14='?' (DbType = Int64), @p15='?' (Size = 4000), @p16='?' (DbType = Int64), @p17='?' (Size = 4000), @p18='?' (DbType = DateTime2), @p19='?' (Size = 4000), @p20='?' (DbType = Int64), @p21='?' (Size = 4000), @p22='?' (DbType = Int64), @p23='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+DECLARE @inserted0 TABLE ([AssignmentId] bigint, [_Position] [int]);
+MERGE [Ahuser].[AM_ScheduleAssignment_1] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, 0),
+(@p6, @p7, @p8, @p9, @p10, @p11, 1),
+(@p12, @p13, @p14, @p15, @p16, @p17, 2),
+(@p18, @p19, @p20, @p21, @p22, @p23, 3)) AS i ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (i.[AssignedAt], i.[AssignmentStatus], i.[AuditScheduleId], i.[ChapterId], i.[OccurrenceId], i.[SectionId])
+OUTPUT INSERTED.[AssignmentId], i._Position
+INTO @inserted0;
+
+SELECT [i].[AssignmentId] FROM @inserted0 i
+ORDER BY [i].[_Position];
+2025-12-03 16:39:54.347 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:39:54.382 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:39:54.466 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI) in 4919.7464ms
+2025-12-03 16:39:54.471 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.SaveAssignmentWithTeam (WebAPI)'
+2025-12-03 16:39:54.490 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditSchedule/67/assignment-with-team application/json-patch+json 225 - 200 824 application/json;+charset=utf-8 5261.7691ms
+2025-12-03 16:42:29.235 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/AuditExecution/reassignAudit?auditId=67&remark=Timbktu application/json-patch+json 190
+2025-12-03 16:42:29.266 +05:30 [INF] CORS policy execution successful.
+2025-12-03 16:42:29.268 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI)'
+2025-12-03 16:42:29.286 +05:30 [INF] Route matched with {action = "ReassignAudit", controller = "AuditExecution"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ReassignAudit(Int64, WebAPI.Models.AuditModule.ScheduleAssignmentWithTeamRequest, System.String) on controller WebAPI.Controllers.AuditModule.AuditExecutionController (WebAPI).
+2025-12-03 16:42:29.318 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-12-03 16:42:29.356 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[AccreditationBody], [t].[CreatedAt], [t].[CreatedBy], [t].[Edition], [t].[HasChapters], [t].[HasSections], [t].[HasStandards], [t].[IsActive], [t].[IsDeleted], [t].[MainCategoryId], [t].[Name], [t].[RequirementType], [t].[RequiresMetrics], [t].[Status], [t].[SubCategoryId], [t].[Type], [t].[UpdatedAt], [t].[UpdatedBy], [t].[Version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE ([a].[AuditScheduleId] = @__id_0) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:29.387 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__auditScheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+WHERE ([a].[AuditScheduleId] = @__auditScheduleId_0) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+ORDER BY [a].[OccurrenceStart]
+2025-12-03 16:42:29.493 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:29.533 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:29.561 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.581 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@p7='?' (DbType = Int64), @p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[AM_AssignedUser_1] SET [AssignmentIds] = @p0, [AuditScheduleId] = @p1, [IsActive] = @p2, [IsLead] = @p3, [OccurrenceId] = @p4, [UserId] = @p5, [UserRole] = @p6
+WHERE [AssignedUserId] = @p7;
+SELECT @@ROWCOUNT;
+2025-12-03 16:42:29.588 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.614 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:42:29.623 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.642 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:42:29.732 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.805 +05:30 [INF] Executed DbCommand (70ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:42:29.835 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:29.858 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:29.864 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.891 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:42:29.897 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.924 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:42:29.931 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:29.954 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:42:29.981 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:30.003 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-12-03 16:42:30.010 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:30.028 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = Int64), @p3='?' (Size = 4000), @p4='?' (DbType = Int64), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_ScheduleAssignment_1] ([AssignedAt], [AssignmentStatus], [AuditScheduleId], [ChapterId], [OccurrenceId], [SectionId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [AssignmentId]
+FROM [Ahuser].[AM_ScheduleAssignment_1]
+WHERE @@ROWCOUNT = 1 AND [AssignmentId] = scope_identity();
+2025-12-03 16:42:30.036 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:30.055 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int64), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int64), @p5='?' (DbType = Int64), @p6='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[AM_AssignedUser_1] ([AssignmentIds], [AuditScheduleId], [IsActive], [IsLead], [OccurrenceId], [UserId], [UserRole])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT [AssignedUserId]
+FROM [Ahuser].[AM_AssignedUser_1]
+WHERE @@ROWCOUNT = 1 AND [AssignedUserId] = scope_identity();
+2025-12-03 16:42:30.062 +05:30 [WRN] Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+2025-12-03 16:42:30.081 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@p0='?' (DbType = Int64), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int64), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AM_ReassignmentHistory] ([AuditScheduleId], [NewAssignmentIds], [NewUserIds], [OccurrenceId], [OldAssignmentIds], [OldUserIds], [ReassignedAt], [ReassignedBy], [Remark])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT [ReassignmentId]
+FROM [Ahuser].[tbl_AM_ReassignmentHistory]
+WHERE @@ROWCOUNT = 1 AND [ReassignmentId] = scope_identity();
+2025-12-03 16:42:30.106 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-12-03 16:42:30.111 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI) in 820.0196ms
+2025-12-03 16:42:30.115 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditExecutionController.ReassignAudit (WebAPI)'
+2025-12-03 16:42:30.119 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/AuditExecution/reassignAudit?auditId=67&remark=Timbktu application/json-patch+json 190 - 200 111 application/json;+charset=utf-8 883.9115ms

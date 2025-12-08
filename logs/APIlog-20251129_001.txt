@@ -1,0 +1,1011 @@
+2025-11-29 14:07:42.789 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 14:07:43.246 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 14:07:44.167 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 14:07:47.121 +05:30 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-11-29 14:07:47.127 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at WebAPI.Helpers.Common.TelemetricSync.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC\Helpers\Common\TelemetricSync.cs:line 36
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-11-29 14:07:47.132 +05:30 [INF] Application is shutting down...
+2025-11-29 14:08:53.600 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 14:08:53.737 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 14:08:54.979 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 14:08:56.873 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-29 14:08:56.875 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-29 14:08:56.895 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-29 14:08:56.899 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-29 14:08:56.901 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-29 14:08:56.946 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-29 14:08:56.950 +05:30 [INF] Hosting environment: Development
+2025-11-29 14:08:56.953 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-29 14:08:57.375 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-29 14:08:57.470 +05:30 [INF] Server nikhil:13876:ceae6749 successfully announced in 520.0766 ms
+2025-11-29 14:08:57.483 +05:30 [INF] Server nikhil:13876:ceae6749 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 14:08:57.562 +05:30 [INF] 1 servers were removed due to timeout
+2025-11-29 14:08:57.614 +05:30 [INF] Server nikhil:13876:ceae6749 all the dispatchers started
+2025-11-29 14:08:57.785 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 411.3768ms
+2025-11-29 14:08:57.820 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+2025-11-29 14:08:57.833 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 16459 application/javascript;+charset=utf-8 13.4817ms
+2025-11-29 14:08:57.905 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-29 14:08:58.476 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 570.7041ms
+2025-11-29 14:09:20.507 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:09:20.767 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:09:20.823 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:09:22.708 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:09:22.714 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:09:23.134 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:09:24.009 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:09:24.082 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:09:24.135 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 3302.0042ms
+2025-11-29 14:09:24.139 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:09:24.158 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 71 application/json;+charset=utf-8 3651.0662ms
+2025-11-29 14:09:38.208 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:09:38.228 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:09:38.233 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:09:38.248 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:09:38.315 +05:30 [INF] Executed DbCommand (34ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:09:38.316 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:09:38.318 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 85.1888ms
+2025-11-29 14:09:38.318 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:09:38.319 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 71 application/json;+charset=utf-8 111.5673ms
+2025-11-29 14:10:09.236 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:10:09.247 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:10:09.247 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:10:09.383 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:10:09.402 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:10:09.402 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:10:09.402 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 154.6905ms
+2025-11-29 14:10:09.402 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:10:09.404 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 71 application/json;+charset=utf-8 167.1877ms
+2025-11-29 14:10:40.748 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 14:10:40.881 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 14:10:41.672 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 14:10:43.594 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-29 14:10:43.596 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-29 14:10:43.615 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-29 14:10:43.619 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-29 14:10:43.622 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-29 14:10:43.673 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-29 14:10:43.678 +05:30 [INF] Hosting environment: Development
+2025-11-29 14:10:43.682 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-29 14:10:43.922 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-29 14:10:44.003 +05:30 [INF] Server nikhil:28496:241f1016 successfully announced in 321.8159 ms
+2025-11-29 14:10:44.018 +05:30 [INF] Server nikhil:28496:241f1016 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 14:10:44.148 +05:30 [INF] Server nikhil:28496:241f1016 all the dispatchers started
+2025-11-29 14:10:44.359 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 438.9381ms
+2025-11-29 14:10:44.403 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - -
+2025-11-29 14:10:44.414 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - - - 200 16459 application/javascript;+charset=utf-8 12.1073ms
+2025-11-29 14:10:44.484 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-29 14:10:45.037 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 552.9706ms
+2025-11-29 14:10:58.875 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:10:59.146 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:10:59.202 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:11:00.911 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:11:00.916 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:11:01.292 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:11:02.128 +05:30 [INF] Executed DbCommand (69ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:11:02.191 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:11:02.225 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 3016.0472ms
+2025-11-29 14:11:02.227 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:11:02.241 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 71 application/json;+charset=utf-8 3365.6099ms
+2025-11-29 14:11:10.987 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:11:11.007 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:11:11.007 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:12:11.101 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:13:19.563 +05:30 [INF] Executed DbCommand (158ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:13:35.573 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:13:38.691 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 147683.1735ms
+2025-11-29 14:13:38.691 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:13:40.963 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 71 application/json;+charset=utf-8 149975.9186ms
+2025-11-29 14:18:51.308 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:18:51.321 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:18:51.323 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:18:55.620 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:18:55.652 +05:30 [INF] Executed DbCommand (30ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:18:59.714 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:19:13.259 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 21935.3507ms
+2025-11-29 14:19:13.259 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:19:16.181 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 293 application/json;+charset=utf-8 24873.5934ms
+2025-11-29 14:19:34.060 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics/4 - -
+2025-11-29 14:19:52.051 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI)'
+2025-11-29 14:19:52.055 +05:30 [INF] Route matched with {action = "GetById", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetById(Int32, Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:19:52.737 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:19:52.792 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:19:55.078 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:20:21.893 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI) in 29837.3572ms
+2025-11-29 14:20:21.893 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI)'
+2025-11-29 14:20:24.822 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics/4 - - - 200 290 application/json;+charset=utf-8 50761.3113ms
+2025-11-29 14:20:54.786 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:5001/api/measurableElements/57/metrics/4 application/json-patch+json 287
+2025-11-29 14:20:54.792 +05:30 [INF] CORS policy execution successful.
+2025-11-29 14:20:54.794 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI)'
+2025-11-29 14:20:54.800 +05:30 [INF] Route matched with {action = "Update", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] Update(Int32, Int32, WebAPI.Models.AuditModule.AM_Metric) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:20:54.905 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:20:54.926 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:20:54.957 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__meId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Id], [t].[created_by], [t].[created_datetime], [t].[display_order], [t].[IsDeleted], [t].[MetricId], [t].[MetricType], [t].[standard_id], [t].[template_id], [t].[updated_by], [t].[updated_datetime], [t].[code], [t].[description], [t].[name]
+FROM [Ahuser].[tbl_Demo_MeasurableElement] AS [t]
+WHERE ([t].[Id] = @__meId_0) AND ([t].[IsDeleted] = CAST(0 AS bit))
+2025-11-29 14:20:55.285 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (Size = 50), @p1='?' (Size = 500), @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int32), @p5='?' (Size = 200), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Int64), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[tbl_AU_Metrics] SET [code] = @p0, [description] = @p1, [display_order] = @p2, [is_deleted] = @p3, [measurable_element_id] = @p4, [name] = @p5, [template_id] = @p6, [created_at] = @p7, [created_by] = @p8, [updated_at] = @p9, [updated_by] = @p10
+WHERE [metric_id] = @p11;
+SELECT @@ROWCOUNT;
+2025-11-29 14:20:55.347 +05:30 [INF] Executing ObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:20:55.348 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI) in 547.7742ms
+2025-11-29 14:20:55.348 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI)'
+2025-11-29 14:20:55.349 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:5001/api/measurableElements/57/metrics/4 application/json-patch+json 287 - 200 312 application/json;+charset=utf-8 562.9095ms
+2025-11-29 14:21:05.362 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:21:05.556 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-29 14:21:05.716 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 14:21:05.744 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:05.765 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:05.781 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:05.797 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 14:21:30.149 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:5001/api/measurableElements/57/metrics/4 - -
+2025-11-29 14:21:30.150 +05:30 [INF] CORS policy execution successful.
+2025-11-29 14:21:30.151 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI)'
+2025-11-29 14:21:32.111 +05:30 [INF] Route matched with {action = "Delete", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] Delete(Int32, Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:21:33.075 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:21:33.100 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:21:33.490 +05:30 [INF] Executed DbCommand (55ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:33.497 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE [t].[metric_id] = @__id_0
+2025-11-29 14:21:33.506 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:33.978 +05:30 [INF] Executed DbCommand (440ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (Size = 50), @p1='?' (Size = 500), @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int32), @p5='?' (Size = 200), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Int64), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[tbl_AU_Metrics] SET [code] = @p0, [description] = @p1, [display_order] = @p2, [is_deleted] = @p3, [measurable_element_id] = @p4, [name] = @p5, [template_id] = @p6, [created_at] = @p7, [created_by] = @p8, [updated_at] = @p9, [updated_by] = @p10
+WHERE [metric_id] = @p11;
+SELECT @@ROWCOUNT;
+2025-11-29 14:21:34.020 +05:30 [INF] Executed DbCommand (36ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 14:21:34.021 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:21:34.022 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI) in 1910.946ms
+2025-11-29 14:21:34.022 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI)'
+2025-11-29 14:21:34.023 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:5001/api/measurableElements/57/metrics/4 - - - 200 72 application/json;+charset=utf-8 3873.1137ms
+2025-11-29 14:22:54.805 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 14:22:54.884 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 14:22:55.280 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 14:22:56.555 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-29 14:22:56.556 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-29 14:22:56.566 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-29 14:22:56.568 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-29 14:22:56.569 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-29 14:22:56.588 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-29 14:22:56.591 +05:30 [INF] Hosting environment: Development
+2025-11-29 14:22:56.593 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-29 14:22:56.726 +05:30 [INF] Server nikhil:28560:8693c6d8 successfully announced in 141.6582 ms
+2025-11-29 14:22:56.730 +05:30 [INF] Server nikhil:28560:8693c6d8 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 14:22:56.740 +05:30 [INF] Server nikhil:28560:8693c6d8 all the dispatchers started
+2025-11-29 14:23:07.735 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/measurableElements/57/metrics application/json-patch+json 283
+2025-11-29 14:23:07.868 +05:30 [INF] CORS policy execution successful.
+2025-11-29 14:23:07.914 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Create (WebAPI)'
+2025-11-29 14:23:07.966 +05:30 [INF] Route matched with {action = "Create", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] Create(Int32, WebAPI.Models.AuditModule.AM_Metric) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:23:09.652 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:23:09.657 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 14:23:09.999 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:23:10.439 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__meId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Id], [t].[created_by], [t].[created_datetime], [t].[display_order], [t].[IsDeleted], [t].[MetricId], [t].[MetricType], [t].[standard_id], [t].[template_id], [t].[updated_by], [t].[updated_datetime], [t].[code], [t].[description], [t].[name]
+FROM [Ahuser].[tbl_Demo_MeasurableElement] AS [t]
+WHERE ([t].[Id] = @__meId_0) AND ([t].[IsDeleted] = CAST(0 AS bit))
+2025-11-29 14:23:10.826 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?' (Size = 50), @p1='?' (Size = 500), @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int32), @p5='?' (Size = 200), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Int64), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Ahuser].[tbl_AU_Metrics] ([code], [description], [display_order], [is_deleted], [measurable_element_id], [name], [template_id], [created_at], [created_by], [updated_at], [updated_by])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+SELECT [metric_id]
+FROM [Ahuser].[tbl_AU_Metrics]
+WHERE @@ROWCOUNT = 1 AND [metric_id] = scope_identity();
+2025-11-29 14:23:10.908 +05:30 [INF] Executing ObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:23:10.934 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.Create (WebAPI) in 2959.497ms
+2025-11-29 14:23:10.937 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Create (WebAPI)'
+2025-11-29 14:23:10.950 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/measurableElements/57/metrics application/json-patch+json 283 - 200 287 application/json;+charset=utf-8 3216.0298ms
+2025-11-29 14:23:23.525 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - -
+2025-11-29 14:23:23.551 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:23:23.560 +05:30 [INF] Route matched with {action = "GetAll", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAll(Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:23:23.586 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:23:23.710 +05:30 [INF] Executed DbCommand (46ms) [Parameters=[@__measurableElementId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[measurable_element_id] = @__measurableElementId_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+ORDER BY [t].[display_order]
+2025-11-29 14:23:23.731 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:23:23.737 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI) in 173.7529ms
+2025-11-29 14:23:23.740 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetAll (WebAPI)'
+2025-11-29 14:23:23.743 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics - - - 200 525 application/json;+charset=utf-8 217.5423ms
+2025-11-29 14:23:32.411 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics/5 - -
+2025-11-29 14:23:32.415 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI)'
+2025-11-29 14:23:32.421 +05:30 [INF] Route matched with {action = "GetById", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetById(Int32, Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:23:32.560 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:23:32.700 +05:30 [INF] Executed DbCommand (121ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:23:32.705 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:23:32.708 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI) in 283.4055ms
+2025-11-29 14:23:32.711 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.GetById (WebAPI)'
+2025-11-29 14:23:32.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/measurableElements/57/metrics/5 - - - 200 282 application/json;+charset=utf-8 301.7282ms
+2025-11-29 14:23:42.618 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:5001/api/measurableElements/57/metrics/4 application/json-patch+json 283
+2025-11-29 14:23:42.620 +05:30 [INF] CORS policy execution successful.
+2025-11-29 14:23:42.621 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI)'
+2025-11-29 14:23:42.626 +05:30 [INF] Route matched with {action = "Update", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] Update(Int32, Int32, WebAPI.Models.AuditModule.AM_Metric) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:23:42.635 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:23:42.662 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:23:42.683 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__meId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Id], [t].[created_by], [t].[created_datetime], [t].[display_order], [t].[IsDeleted], [t].[MetricId], [t].[MetricType], [t].[standard_id], [t].[template_id], [t].[updated_by], [t].[updated_datetime], [t].[code], [t].[description], [t].[name]
+FROM [Ahuser].[tbl_Demo_MeasurableElement] AS [t]
+WHERE ([t].[Id] = @__meId_0) AND ([t].[IsDeleted] = CAST(0 AS bit))
+2025-11-29 14:23:42.773 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (Size = 50), @p1='?' (Size = 500), @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int32), @p5='?' (Size = 200), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Int64), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[tbl_AU_Metrics] SET [code] = @p0, [description] = @p1, [display_order] = @p2, [is_deleted] = @p3, [measurable_element_id] = @p4, [name] = @p5, [template_id] = @p6, [created_at] = @p7, [created_by] = @p8, [updated_at] = @p9, [updated_by] = @p10
+WHERE [metric_id] = @p11;
+SELECT @@ROWCOUNT;
+2025-11-29 14:23:42.794 +05:30 [INF] Executing ObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:23:42.796 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI) in 167.3013ms
+2025-11-29 14:23:42.799 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Update (WebAPI)'
+2025-11-29 14:23:42.801 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:5001/api/measurableElements/57/metrics/4 application/json-patch+json 283 - 200 308 application/json;+charset=utf-8 182.9148ms
+2025-11-29 14:23:53.372 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:5001/api/measurableElements/57/metrics/4 - -
+2025-11-29 14:23:53.374 +05:30 [INF] CORS policy execution successful.
+2025-11-29 14:23:53.376 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI)'
+2025-11-29 14:23:53.390 +05:30 [INF] Route matched with {action = "Delete", controller = "Metrics"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] Delete(Int32, Int32) on controller WebAPI.Controllers.AuditModule.MetricsController (WebAPI).
+2025-11-29 14:23:53.402 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 14:23:53.450 +05:30 [INF] Executed DbCommand (41ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE ([t].[metric_id] = @__id_0) AND ([t].[is_deleted] = CAST(0 AS bit))
+2025-11-29 14:23:53.502 +05:30 [INF] Executed DbCommand (36ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[metric_id], [t].[code], [t].[description], [t].[display_order], [t].[is_deleted], [t].[measurable_element_id], [t].[name], [t].[template_id], [t].[created_at], [t].[created_by], [t].[updated_at], [t].[updated_by]
+FROM [Ahuser].[tbl_AU_Metrics] AS [t]
+WHERE [t].[metric_id] = @__id_0
+2025-11-29 14:23:53.590 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (Size = 50), @p1='?' (Size = 500), @p2='?' (DbType = Int32), @p3='?' (DbType = Boolean), @p4='?' (DbType = Int32), @p5='?' (Size = 200), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Int64), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [Ahuser].[tbl_AU_Metrics] SET [code] = @p0, [description] = @p1, [display_order] = @p2, [is_deleted] = @p3, [measurable_element_id] = @p4, [name] = @p5, [template_id] = @p6, [created_at] = @p7, [created_by] = @p8, [updated_at] = @p9, [updated_by] = @p10
+WHERE [metric_id] = @p11;
+SELECT @@ROWCOUNT;
+2025-11-29 14:23:53.636 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 14:23:53.641 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI) in 244.7855ms
+2025-11-29 14:23:53.645 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.MetricsController.Delete (WebAPI)'
+2025-11-29 14:23:53.648 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:5001/api/measurableElements/57/metrics/4 - - - 200 72 application/json;+charset=utf-8 276.2355ms
+2025-11-29 14:44:33.952 +05:30 [ERR] Execution RecurringJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:09
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 800
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 67
+   at Hangfire.Server.RecurringJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 423
+   at Hangfire.Server.RecurringJobScheduler.EnqueueNextRecurringJobs(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 203
+   at Hangfire.Server.RecurringJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 170
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:44:33.952 +05:30 [WRN] Server nikhil:28560:8693c6d8 encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 406
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:44:33.952 +05:30 [ERR] Execution DelayedJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 406
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 800
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 67
+   at Hangfire.Server.DelayedJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 411
+   at Hangfire.Server.DelayedJobScheduler.EnqueueNextScheduledJobs(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 167
+   at Hangfire.Server.DelayedJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 142
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:44:57.597 +05:30 [ERR] Execution Worker is in the Failed state now due to an exception, execution will be retried in no more than 00:05:00
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerJobQueue.FetchJob(String[] queues) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 169
+   at Hangfire.SqlServer.SqlServerJobQueue.DequeueUsingSlidingInvisibilityTimeout(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 98
+   at Hangfire.SqlServer.SqlServerJobQueue.Dequeue(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 67
+   at Hangfire.SqlServer.SqlServerConnection.FetchNextJob(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 81
+   at Hangfire.Server.Worker.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\Worker.cs:line 107
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:45:04.000 +05:30 [WRN] Server nikhil:28560:8693c6d8 encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:45:34.009 +05:30 [WRN] Server nikhil:28560:8693c6d8 encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 14:46:04.062 +05:30 [WRN] Server nikhil:28560:8693c6d8 was considered dead by other servers, restarting...
+2025-11-29 14:46:04.064 +05:30 [INF] Server nikhil:28560:8693c6d8 caught restart signal...
+2025-11-29 14:46:04.083 +05:30 [INF] Server nikhil:28560:8693c6d8 All dispatchers stopped
+2025-11-29 14:46:04.106 +05:30 [INF] Server nikhil:28560:8693c6d8 successfully reported itself as stopped in 17.9577 ms
+2025-11-29 14:46:04.109 +05:30 [INF] Server nikhil:28560:8693c6d8 has been stopped in total 41.2388 ms
+2025-11-29 14:46:04.127 +05:30 [INF] Server nikhil:28560:8320799f successfully announced in 16.0674 ms
+2025-11-29 14:46:04.131 +05:30 [INF] Server nikhil:28560:8320799f is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 14:46:04.147 +05:30 [INF] Server nikhil:28560:8320799f all the dispatchers started
+2025-11-29 15:09:53.288 +05:30 [WRN] Server nikhil:28560:8320799f was considered dead by other servers, restarting...
+2025-11-29 15:09:53.290 +05:30 [INF] Server nikhil:28560:8320799f caught restart signal...
+2025-11-29 15:09:53.292 +05:30 [WRN] Server nikhil:28560:8320799f stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-29 15:09:53.314 +05:30 [INF] Server nikhil:28560:8320799f successfully reported itself as stopped in 19.0646 ms
+2025-11-29 15:09:53.316 +05:30 [INF] Server nikhil:28560:8320799f has been stopped in total 23.785 ms
+2025-11-29 15:09:53.346 +05:30 [INF] Server nikhil:28560:242b986e successfully announced in 28.825 ms
+2025-11-29 15:09:53.349 +05:30 [INF] Server nikhil:28560:242b986e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 15:09:53.360 +05:30 [INF] Server nikhil:28560:242b986e all the dispatchers started
+2025-11-29 15:17:58.110 +05:30 [INF] Server nikhil:28560:242b986e caught stopping signal...
+2025-11-29 15:17:58.113 +05:30 [INF] Application is shutting down...
+2025-11-29 15:17:58.672 +05:30 [INF] Server nikhil:28560:242b986e caught stopped signal...
+2025-11-29 15:17:59.017 +05:30 [INF] Server nikhil:28560:242b986e All dispatchers stopped
+2025-11-29 15:17:59.046 +05:30 [INF] Server nikhil:28560:242b986e successfully reported itself as stopped in 25.5398 ms
+2025-11-29 15:17:59.049 +05:30 [INF] Server nikhil:28560:242b986e has been stopped in total 936.8383 ms
+2025-11-29 15:18:42.458 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 15:18:42.608 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 15:18:43.246 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 15:18:45.188 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-29 15:18:45.190 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-29 15:18:45.212 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-29 15:18:45.214 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-29 15:18:45.217 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-29 15:18:45.266 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-29 15:18:45.270 +05:30 [INF] Hosting environment: Development
+2025-11-29 15:18:45.272 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-29 15:18:45.493 +05:30 [INF] Server nikhil:31932:7dfd773e successfully announced in 244.4024 ms
+2025-11-29 15:18:45.500 +05:30 [INF] Server nikhil:31932:7dfd773e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 15:18:45.518 +05:30 [INF] Server nikhil:31932:7dfd773e all the dispatchers started
+2025-11-29 15:18:46.576 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-29 15:18:46.752 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 175.8689ms
+2025-11-29 15:18:47.103 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-29 15:18:47.765 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 661.6843ms
+2025-11-29 15:19:34.817 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 15:19:34.821 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 15:19:35.273 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:19:36.063 +05:30 [INF] Executed DbCommand (74ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-29 15:19:36.298 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.338 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.380 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.441 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.475 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.499 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.521 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.548 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:19:36.570 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.595 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.619 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.641 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:19:36.663 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:21:28.183 +05:30 [WRN] Server nikhil:31932:7dfd773e encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A transport-level error has occurred when receiving results from the server. (provider: Session Provider, error: 19 - Physical connection is not usable)
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryPrepareBuffer()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadByte(Byte& value)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 2965
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 656
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 527
+   at Hangfire.SqlServer.SqlServerConnection.<>c.<Heartbeat>b__23_0(SqlServerStorage storage, DbConnection connection, String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 553
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 292
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:1f4e0f43-e363-4fe5-bd40-b693c0b42167
+Error Number:-1,State:0,Class:20
+2025-11-29 15:21:42.321 +05:30 [ERR] Execution DelayedJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+System.InvalidOperationException: Timeout expired.  The timeout period elapsed prior to obtaining a connection from the pool.  This may have occurred because all pooled connections were in use and max pool size was reached.
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 800
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 67
+   at Hangfire.Server.DelayedJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 411
+   at Hangfire.Server.DelayedJobScheduler.EnqueueNextScheduledJobs(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 167
+   at Hangfire.Server.DelayedJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\DelayedJobScheduler.cs:line 142
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+2025-11-29 15:21:42.377 +05:30 [ERR] Execution Worker is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+System.InvalidOperationException: Timeout expired.  The timeout period elapsed prior to obtaining a connection from the pool.  This may have occurred because all pooled connections were in use and max pool size was reached.
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 301
+   at Hangfire.SqlServer.SqlServerJobQueue.FetchJob(String[] queues) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 169
+   at Hangfire.SqlServer.SqlServerJobQueue.DequeueUsingSlidingInvisibilityTimeout(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 136
+   at Hangfire.SqlServer.SqlServerJobQueue.Dequeue(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerJobQueue.cs:line 67
+   at Hangfire.SqlServer.SqlServerConnection.FetchNextJob(String[] queues, CancellationToken cancellationToken) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 81
+   at Hangfire.Server.Worker.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\Worker.cs:line 107
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+2025-11-29 15:21:44.697 +05:30 [ERR] Execution RecurringJobScheduler is in the Failed state now due to an exception, execution will be retried in no more than 00:00:04
+System.InvalidOperationException: Timeout expired.  The timeout period elapsed prior to obtaining a connection from the pool.  This may have occurred because all pooled connections were in use and max pool size was reached.
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerConnection.AcquireLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 800
+   at Hangfire.SqlServer.SqlServerConnection.AcquireDistributedLock(String resource, TimeSpan timeout) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 67
+   at Hangfire.Server.RecurringJobScheduler.UseConnectionDistributedLock[T](JobStorage storage, Func`2 action) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 423
+   at Hangfire.Server.RecurringJobScheduler.EnqueueNextRecurringJobs(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 203
+   at Hangfire.Server.RecurringJobScheduler.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\RecurringJobScheduler.cs:line 170
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Server\BackgroundProcessDispatcherBuilder.cs:line 71
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state) in C:\projects\hangfire-525\src\Hangfire.Core\Processing\BackgroundExecution.cs:line 118
+2025-11-29 15:21:58.468 +05:30 [WRN] Server nikhil:31932:7dfd773e encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (64): The specified network name is no longer available.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:64,State:0,Class:20
+2025-11-29 15:22:28.489 +05:30 [WRN] Server nikhil:31932:7dfd773e encountered an exception while sending heartbeat
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): The network path was not found.
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Hangfire.SqlServer.SqlServerStorage.CreateAndOpenConnection() in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 417
+   at Hangfire.SqlServer.SqlServerStorage.UseConnection[TContext,TResult](DbConnection dedicatedConnection, Func`4 func, TContext context) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerStorage.cs:line 291
+   at Hangfire.SqlServer.SqlServerConnection.Heartbeat(String serverId) in C:\projects\hangfire-525\src\Hangfire.SqlServer\SqlServerConnection.cs:line 548
+   at Hangfire.Server.ServerHeartbeatProcess.Execute(BackgroundProcessContext context) in C:\projects\hangfire-525\src\Hangfire.Core\Server\ServerHeartbeatProcess.cs:line 50
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-11-29 15:22:58.667 +05:30 [INF] Server nikhil:31932:7dfd773e is now able to continue sending heartbeats
+2025-11-29 15:23:29.257 +05:30 [INF] Execution RecurringJobScheduler recovered from the Failed state after 00:01:44.5458156 and is in the Running state now
+2025-11-29 15:23:29.271 +05:30 [INF] Execution DelayedJobScheduler recovered from the Failed state after 00:01:46.9402197 and is in the Running state now
+2025-11-29 15:24:00.825 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:24:00.878 +05:30 [INF] Executed DbCommand (48ms) [Parameters=[@__startOfDay_0='?' (DbType = DateTime2), @__endOfDay_1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE (([a].[OccurrenceStart] >= @__startOfDay_0) AND ([a].[OccurrenceStart] <= @__endOfDay_1)) AND (([a].[OccurrenceStatus] <> N'Cancelled') OR [a].[OccurrenceStatus] IS NULL)
+2025-11-29 15:24:00.912 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:00.948 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:00.980 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:01.014 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:01.051 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.086 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64), @__occurrenceId_1='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND ([a].[OccurrenceId] = @__occurrenceId_1)) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:01.124 +05:30 [INF] Executed DbCommand (35ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:01.156 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[@__scheduleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AssignedUserId], [a].[AssignmentIds], [a].[AuditScheduleId], [a].[IsActive], [a].[IsLead], [a].[OccurrenceId], [a].[UserId], [a].[UserRole]
+FROM [Ahuser].[AM_AssignedUser_1] AS [a]
+WHERE (([a].[AuditScheduleId] = @__scheduleId_0) AND [a].[OccurrenceId] IS NULL) AND ([a].[IsActive] = CAST(1 AS bit))
+2025-11-29 15:24:01.202 +05:30 [INF] Executed DbCommand (42ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.229 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.270 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.299 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.331 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__occurrenceId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[OccurrenceId], [a].[AuditScheduleId], [a].[CreatedAt], [a].[IcalUid], [a].[IsInviteSent], [a].[OccurrenceEnd], [a].[OccurrenceStart], [a].[OccurrenceStatus], [a0].[AuditScheduleId], [a0].[AuditEndDate], [a0].[AuditFrequency], [a0].[AuditName], [a0].[AuditStartDate], [a0].[AuditStatus], [a0].[CreatedAt], [a0].[CreatedBy], [a0].[DepartmentIds], [a0].[IcalUid], [a0].[IsActive], [a0].[ReminderDaysBefore], [a0].[ReportingDeadline], [a0].[TemplateId], [a0].[TemplateType], [a0].[UpdatedAt], [a0].[UpdatedBy]
+FROM [Ahuser].[AM_AuditOccurrence_1] AS [a]
+INNER JOIN [Ahuser].[AM_AuditSchedule_1] AS [a0] ON [a].[AuditScheduleId] = [a0].[AuditScheduleId]
+WHERE [a].[OccurrenceId] = @__occurrenceId_0
+2025-11-29 15:24:01.582 +05:30 [INF] Execution Worker recovered from the Failed state after 00:02:19.1941138 and is in the Running state now
+2025-11-29 15:24:25.705 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/templates - -
+2025-11-29 15:24:25.800 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-29 15:24:25.805 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-29 15:24:25.807 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/templates - - - 401 0 - 102.2840ms
+2025-11-29 15:27:58.507 +05:30 [INF] Server nikhil:31932:7dfd773e caught stopping signal...
+2025-11-29 15:27:58.510 +05:30 [INF] Application is shutting down...
+2025-11-29 15:27:58.773 +05:30 [INF] Server nikhil:31932:7dfd773e All dispatchers stopped
+2025-11-29 15:27:58.795 +05:30 [INF] Server nikhil:31932:7dfd773e successfully reported itself as stopped in 19.5408 ms
+2025-11-29 15:27:58.796 +05:30 [INF] Server nikhil:31932:7dfd773e has been stopped in total 287.0805 ms
+2025-11-29 15:28:11.349 +05:30 [INF] User profile is available. Using 'C:\Users\Nikhil Mulay\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-29 15:28:11.403 +05:30 [INF] Start installing Hangfire SQL objects...
+2025-11-29 15:28:11.972 +05:30 [INF] Hangfire SQL objects installed.
+2025-11-29 15:28:12.942 +05:30 [INF] Now listening on: https://localhost:5001
+2025-11-29 15:28:12.943 +05:30 [INF] Now listening on: http://localhost:5000
+2025-11-29 15:28:12.951 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: 103.235.104.132@db_petrol'
+2025-11-29 15:28:12.953 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:05.
+2025-11-29 15:28:12.954 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-29 15:28:12.967 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-29 15:28:12.968 +05:30 [INF] Hosting environment: Development
+2025-11-29 15:28:12.969 +05:30 [INF] Content root path: C:\Users\Nikhil Mulay\Downloads\AccreHealthBE_SC
+2025-11-29 15:28:13.091 +05:30 [INF] Server nikhil:32048:7f37d93e successfully announced in 126.4224 ms
+2025-11-29 15:28:13.096 +05:30 [INF] Server nikhil:32048:7f37d93e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 15:28:13.104 +05:30 [INF] Server nikhil:32048:7f37d93e all the dispatchers started
+2025-11-29 15:28:40.579 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-29 15:28:40.658 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 79.2355ms
+2025-11-29 15:28:40.815 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-29 15:28:41.093 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 278.5682ms
+2025-11-29 15:29:58.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule/departments - -
+2025-11-29 15:29:58.587 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllDepartments (WebAPI)'
+2025-11-29 15:29:58.615 +05:30 [INF] Route matched with {action = "GetAllDepartments", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllDepartments() on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-11-29 15:29:59.382 +05:30 [WRN] No store type was specified for the decimal property 'ScoreDecimal' on entity type 'AM_Audit'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 15:29:59.384 +05:30 [WRN] No store type was specified for the decimal property 'Score' on entity type 'AM_AuditAnswer'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-29 15:29:59.596 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:29:59.864 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[DepartmentId], [t].[CreatedBy], [t].[CreatedDate], [t].[DepartmentName], [t].[Description], [t].[FacilityId], [t].[FormData], [t].[HodId], [t].[InCharge], [t].[IsDelete], [t].[LocationId], [t].[ModifiedBy], [t].[ModifiedDate]
+FROM [tbl_MM_Department] AS [t]
+WHERE ([t].[IsDelete] <> CAST(1 AS bit)) OR ([t].[IsDelete] IS NULL)
+ORDER BY [t].[DepartmentName]
+2025-11-29 15:29:59.949 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 15:29:59.981 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllDepartments (WebAPI) in 1360.1255ms
+2025-11-29 15:29:59.984 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllDepartments (WebAPI)'
+2025-11-29 15:29:59.988 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule/departments - - - 200 24224 application/json;+charset=utf-8 1482.4012ms
+2025-11-29 15:31:20.943 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/templates - -
+2025-11-29 15:31:20.955 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI)'
+2025-11-29 15:31:20.960 +05:30 [INF] Route matched with {action = "GetAllTemplates", controller = "Templates"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllTemplates() on controller WebAPI.Controllers.AuditModule.TemplatesController (WebAPI).
+2025-11-29 15:31:20.972 +05:30 [INF] Fetching all templates
+2025-11-29 15:31:20.982 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:31:21.122 +05:30 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2025-11-29 15:31:21.288 +05:30 [INF] Executed DbCommand (155ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[accreditation_body], [t].[created_at], [t].[created_by], [t].[edition], [t].[has_chapters], [t].[has_section], [t].[has_standards], [t].[isactive], [t].[Isdeleted], [t].[main_category_id], [t].[name], [t].[requires_metrics], [t].[status], [t].[sub_category_id], [t].[type], [t].[updated_at], [t].[updated_by], [t].[version], [t4].[Id], [t4].[code], [t4].[created_at], [t4].[created_by], [t4].[description], [t4].[display_order], [t4].[IsDeleted], [t4].[name], [t4].[template_id], [t4].[updated_at], [t4].[updated_by], [t4].[Id0], [t4].[chapter_id], [t4].[created_at0], [t4].[created_by0], [t4].[display_order0], [t4].[IsDeleted0], [t4].[template_id0], [t4].[updated_at0], [t4].[updated_by0], [t4].[code0], [t4].[description0], [t4].[name0], [t4].[Id00], [t4].[created_by00], [t4].[created_datetime], [t4].[display_order00], [t4].[IsDeleted00], [t4].[MetricId], [t4].[MetricType], [t4].[standard_id], [t4].[template_id00], [t4].[updated_by00], [t4].[updated_datetime], [t4].[code00], [t4].[description00], [t4].[name00], [t6].[Id], [t6].[created_at], [t6].[created_by], [t6].[description], [t6].[display_order], [t6].[IsDeleted], [t6].[name], [t6].[template_id], [t6].[updated_at], [t6].[updated_by], [t6].[Id0], [t6].[chapter_id], [t6].[code], [t6].[created_at0], [t6].[created_by0], [t6].[description0], [t6].[display_order0], [t6].[IsDeleted0], [t6].[main_category_id], [t6].[max_score], [t6].[question_text], [t6].[question_type], [t6].[section_id], [t6].[sub_category_id], [t6].[template_id0], [t6].[updated_at0], [t6].[updated_by0], [t10].[Id], [t10].[chapter_id], [t10].[code], [t10].[created_at], [t10].[created_by], [t10].[description], [t10].[display_order], [t10].[IsDeleted], [t10].[main_category_id], [t10].[max_score], [t10].[question_text], [t10].[question_type], [t10].[section_id], [t10].[sub_category_id], [t10].[template_id], [t10].[updated_at], [t10].[updated_by]
+FROM [Ahuser].[tbl_Demo_Template] AS [t]
+LEFT JOIN (
+    SELECT [t0].[Id], [t0].[code], [t0].[created_at], [t0].[created_by], [t0].[description], [t0].[display_order], [t0].[IsDeleted], [t0].[name], [t0].[template_id], [t0].[updated_at], [t0].[updated_by], [t2].[Id] AS [Id0], [t2].[chapter_id], [t2].[created_at] AS [created_at0], [t2].[created_by] AS [created_by0], [t2].[display_order] AS [display_order0], [t2].[IsDeleted] AS [IsDeleted0], [t2].[template_id] AS [template_id0], [t2].[updated_at] AS [updated_at0], [t2].[updated_by] AS [updated_by0], [t2].[code] AS [code0], [t2].[description] AS [description0], [t2].[name] AS [name0], [t2].[Id0] AS [Id00], [t2].[created_by0] AS [created_by00], [t2].[created_datetime], [t2].[display_order0] AS [display_order00], [t2].[IsDeleted0] AS [IsDeleted00], [t2].[MetricId], [t2].[MetricType], [t2].[standard_id], [t2].[template_id0] AS [template_id00], [t2].[updated_by0] AS [updated_by00], [t2].[updated_datetime], [t2].[code0] AS [code00], [t2].[description0] AS [description00], [t2].[name0] AS [name00]
+    FROM [Ahuser].[tbl_Demo_Chapter] AS [t0]
+    LEFT JOIN (
+        SELECT [t1].[Id], [t1].[chapter_id], [t1].[created_at], [t1].[created_by], [t1].[display_order], [t1].[IsDeleted], [t1].[template_id], [t1].[updated_at], [t1].[updated_by], [t1].[code], [t1].[description], [t1].[name], [t3].[Id] AS [Id0], [t3].[created_by] AS [created_by0], [t3].[created_datetime], [t3].[display_order] AS [display_order0], [t3].[IsDeleted] AS [IsDeleted0], [t3].[MetricId], [t3].[MetricType], [t3].[standard_id], [t3].[template_id] AS [template_id0], [t3].[updated_by] AS [updated_by0], [t3].[updated_datetime], [t3].[code] AS [code0], [t3].[description] AS [description0], [t3].[name] AS [name0]
+        FROM [Ahuser].[tbl_Demo_Standard] AS [t1]
+        LEFT JOIN (
+            SELECT [t5].[Id], [t5].[created_by], [t5].[created_datetime], [t5].[display_order], [t5].[IsDeleted], [t5].[MetricId], [t5].[MetricType], [t5].[standard_id], [t5].[template_id], [t5].[updated_by], [t5].[updated_datetime], [t5].[code], [t5].[description], [t5].[name]
+            FROM [Ahuser].[tbl_Demo_MeasurableElement] AS [t5]
+            WHERE [t5].[IsDeleted] = CAST(0 AS bit)
+        ) AS [t3] ON [t1].[Id] = [t3].[standard_id]
+        WHERE [t1].[IsDeleted] = CAST(0 AS bit)
+    ) AS [t2] ON [t0].[Id] = [t2].[chapter_id]
+    WHERE [t0].[IsDeleted] = CAST(0 AS bit)
+) AS [t4] ON [t].[Id] = [t4].[template_id]
+LEFT JOIN (
+    SELECT [t7].[Id], [t7].[created_at], [t7].[created_by], [t7].[description], [t7].[display_order], [t7].[IsDeleted], [t7].[name], [t7].[template_id], [t7].[updated_at], [t7].[updated_by], [t8].[Id] AS [Id0], [t8].[chapter_id], [t8].[code], [t8].[created_at] AS [created_at0], [t8].[created_by] AS [created_by0], [t8].[description] AS [description0], [t8].[display_order] AS [display_order0], [t8].[IsDeleted] AS [IsDeleted0], [t8].[main_category_id], [t8].[max_score], [t8].[question_text], [t8].[question_type], [t8].[section_id], [t8].[sub_category_id], [t8].[template_id] AS [template_id0], [t8].[updated_at] AS [updated_at0], [t8].[updated_by] AS [updated_by0]
+    FROM [Ahuser].[tbl_Demo_Section] AS [t7]
+    LEFT JOIN (
+        SELECT [t9].[Id], [t9].[chapter_id], [t9].[code], [t9].[created_at], [t9].[created_by], [t9].[description], [t9].[display_order], [t9].[IsDeleted], [t9].[main_category_id], [t9].[max_score], [t9].[question_text], [t9].[question_type], [t9].[section_id], [t9].[sub_category_id], [t9].[template_id], [t9].[updated_at], [t9].[updated_by]
+        FROM [Ahuser].[tbl_Demo_Question] AS [t9]
+        WHERE [t9].[IsDeleted] = CAST(0 AS bit)
+    ) AS [t8] ON [t7].[Id] = [t8].[section_id]
+    WHERE [t7].[IsDeleted] = CAST(0 AS bit)
+) AS [t6] ON [t].[Id] = [t6].[template_id]
+LEFT JOIN (
+    SELECT [t11].[Id], [t11].[chapter_id], [t11].[code], [t11].[created_at], [t11].[created_by], [t11].[description], [t11].[display_order], [t11].[IsDeleted], [t11].[main_category_id], [t11].[max_score], [t11].[question_text], [t11].[question_type], [t11].[section_id], [t11].[sub_category_id], [t11].[template_id], [t11].[updated_at], [t11].[updated_by]
+    FROM [Ahuser].[tbl_Demo_Question] AS [t11]
+    WHERE [t11].[IsDeleted] = CAST(0 AS bit)
+) AS [t10] ON ([t].[Id] = [t10].[template_id]) AND [t10].[section_id] IS NULL
+WHERE [t].[Isdeleted] = CAST(0 AS bit)
+ORDER BY [t].[Id], [t4].[Id], [t4].[Id0], [t4].[Id00], [t6].[Id], [t6].[Id0]
+2025-11-29 15:31:21.521 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 15:31:21.574 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI) in 610.917ms
+2025-11-29 15:31:21.575 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI)'
+2025-11-29 15:31:21.577 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/templates - - - 200 123172 application/json;+charset=utf-8 634.3310ms
+2025-11-29 15:34:29.216 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Login/Login application/json-patch+json 134
+2025-11-29 15:34:29.305 +05:30 [INF] CORS policy execution successful.
+2025-11-29 15:34:29.335 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2025-11-29 15:34:29.353 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+2025-11-29 15:34:29.356 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.Common.LoginController.Login (WebAPI)'
+2025-11-29 15:34:29.369 +05:30 [INF] Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(WebAPI.Models.Common.UserMaster) on controller WebAPI.Controllers.Common.LoginController (WebAPI).
+2025-11-29 15:34:29.466 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:34:29.471 +05:30 [WRN] The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.
+2025-11-29 15:34:29.677 +05:30 [INF] Executed DbCommand (199ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[ADConfigurationId], [t].[ADIdentityProvider], [t].[ADRequired], [t].[CreatedBy], [t].[CreatedDate], [t].[DataSyncRequired], [t].[IsADSyncErrorMailSend], [t].[MailId], [t].[MailPassword], [t].[ModifiedBy], [t].[ModifiedDate], [t].[PostLogoutURL], [t].[WindowsUserName], [t].[WindowsUserPassword]
+FROM [tbl_ADConfiguration] AS [t]
+2025-11-29 15:34:29.767 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[DataSyncNotifyId], [t].[ADConfigurationId], [t0].[UserName], [t1].[DepartmentName] AS [Department], [t2].[DesignationName] AS [Designation], [t].[UserId], [t3].[FacilityName], [t4].[CompanyName], [t0].[DefaultFacilityId] AS [FacilityId]
+FROM [tbl_MM_SD_DataSyncNotifiedStaffs] AS [t]
+INNER JOIN [tbl_MM_User] AS [t0] ON [t].[UserId] = [t0].[UserId]
+INNER JOIN [tbl_MM_Department] AS [t1] ON [t0].[DepartmentId] = [t1].[DepartmentId]
+INNER JOIN [tbl_MM_Designation] AS [t2] ON [t0].[DesignationId] = [t2].[DesignationId]
+INNER JOIN [tbl_Facility] AS [t3] ON [t0].[DefaultFacilityId] = [t3].[FacilityId]
+INNER JOIN [tbl_Company] AS [t4] ON [t3].[CompanyId] = [t4].[CompanyId]
+2025-11-29 15:34:29.808 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[AzureADConfigurationId], [t].[ADConfigurationId], [t].[ClientId], [t].[ClientSecret], [t].[CompanyId], [t].[TenantId]
+FROM [tbl_AzureADConfiguration] AS [t]
+2025-11-29 15:34:29.842 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[ClientAttributesId], [t].[ADIdentityProvider], [t].[AttributesName], [t].[CreatedBy], [t].[CreatedDate], [t].[DisplayName], [t].[IsRequiredByClient], [t].[ModifiedBy], [t].[ModifiedDate]
+FROM [tbl_ClientAttributes] AS [t]
+2025-11-29 15:34:29.888 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[CompanyId], [t].[CompanyCode], [t].[CompanyName], [t].[CreatedBy], [t].[CreatedDate], [t].[IsActive], [t].[IsDelete], [t].[LicenseActivatedDate], [t].[LicenseKey], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RenewalDate], [t].[ScreenName], [t].[isFooterLinkHide], [t].[isFooterLogoHide]
+FROM [tbl_Company] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-29 15:34:30.043 +05:30 [INF] Executed DbCommand (112ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[FacilityId], [t].[Address], [t].[ClientID], [t].[ClientSecret], [t].[CompanyId], [t].[ContactPersonEmail], [t].[ContactPersonMobile], [t].[ContactPersonName], [t].[CreatedBy], [t].[CreatedDate], [t].[Email], [t].[EnableSSL], [t].[EnableTLS], [t].[FacilityCode], [t].[FacilityName], [t].[Fax], [t].[IsActive], [t].[IsDelete], [t].[LogoPath], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[RegionId], [t].[ScreenName], [t].[TelephoneNumber], [t].[TenantID], [t].[WebsiteURL]
+FROM [tbl_Facility] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-29 15:34:42.890 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__8__locals1_EmployeeID_0='?' (Size = 4000), @__pwdEncrypted_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE (((([t].[EmployeeID] = @__8__locals1_EmployeeID_0) AND ([t].[Password] = @__pwdEncrypted_1)) AND ([t].[IsDelete] = CAST(0 AS bit))) AND ([t].[ActiveStatus] = N'Active')) AND ([t].[IsUserLocked] = CAST(0 AS bit))
+2025-11-29 15:34:42.994 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[@__8__locals1_EmployeeID_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Autoid], [t].[CreatedBy], [t].[CreatedDate], [t].[EmployeeId], [t].[FacilityId], [t].[IsPasswordReset], [t].[LinkExpiryDate], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ResetURLLink]
+FROM [tbl_mm_resetPasswordLinkLog] AS [t]
+WHERE [t].[EmployeeId] = @__8__locals1_EmployeeID_0
+2025-11-29 15:34:43.073 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[GroupId], [t].[ClientID], [t].[ClientSecret], [t].[CreatedBy], [t].[CreatedDate], [t].[EnableSSL], [t].[EnableTLS], [t].[GroupLogo], [t].[HeaderSkinColor], [t].[HomePagePendingTile], [t].[HostedURL], [t].[HostedserverPath], [t].[IsDelete], [t].[IsEnableStaffDemographic], [t].[IsGroupwiseMailConfig], [t].[IsGroupwiseMaster], [t].[IsSameEmail], [t].[MailHost], [t].[MailPortNumber], [t].[MailType], [t].[ModifiedBy], [t].[ModifiedDate], [t].[ScreenName], [t].[SessionIdleTimeInMinutes], [t].[SidebarSkinColor], [t].[TenantID]
+FROM [tbl_GroupConfig] AS [t]
+WHERE [t].[IsDelete] = CAST(0 AS bit)
+2025-11-29 15:34:43.142 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@__authUser_ADUserLogonName_0='?' (Size = 4000), @__authUser_MailId_1='?' (Size = 4000), @__authUser_EmployeeID_2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[UserId], [t].[ADUserLogonName], [t].[ActiveStatus], [t].[Age], [t].[CreatedBy], [t].[CreatedDate], [t].[DefaultFacilityId], [t].[DepartmentHod], [t].[DepartmentId], [t].[DepartmentIncharge], [t].[DesignationId], [t].[Dob], [t].[Doh], [t].[EmpSignature], [t].[EmployeeID], [t].[EmployeeSubTypeId], [t].[EmploymentTypeId], [t].[FormData], [t].[Gender], [t].[InActiveDate], [t].[IsCreatedByDataSync], [t].[IsDelete], [t].[IsPasswordExpired], [t].[IsPhysician], [t].[IsShowPendingHomeDashboard], [t].[IsUserLocked], [t].[LastLoginDateTime], [t].[MailId], [t].[MobileNumber], [t].[ModifiedBy], [t].[ModifiedDate], [t].[Password], [t].[PhysicianLevelId], [t].[ReportingTo], [t].[ScreenName], [t].[SecondaryDesignationID], [t].[StaffCategoryId], [t].[UserImage], [t].[UserName]
+FROM [tbl_MM_User] AS [t]
+WHERE (([t].[ADUserLogonName] = @__authUser_ADUserLogonName_0) OR ([t].[MailId] = @__authUser_MailId_1)) OR ([t].[EmployeeID] = @__authUser_EmployeeID_2)
+2025-11-29 15:34:43.297 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@p1='?' (DbType = Int64), @p0='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+UPDATE [tbl_MM_User] SET [LastLoginDateTime] = @p0
+WHERE [UserId] = @p1;
+SELECT @@ROWCOUNT;
+2025-11-29 15:34:43.454 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int64), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Int64), @p7='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_EventLog] ([EventDetails], [EventName], [EventTimestamp], [FacilityId], [MenuId], [ModuleId], [PerformedBy], [ReferenceNo])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT [Id]
+FROM [tbl_EventLog]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();
+2025-11-29 15:34:43.490 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [tbl_MM_UserLoginLog] ([IpAddress], [LoginDateTime], [UserId])
+VALUES (@p0, @p1, @p2);
+SELECT [LoginId]
+FROM [tbl_MM_UserLoginLog]
+WHERE @@ROWCOUNT = 1 AND [LoginId] = scope_identity();
+2025-11-29 15:34:43.555 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType25`14[[<>f__AnonymousType26`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], WebAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-29 15:34:43.563 +05:30 [INF] Executed action WebAPI.Controllers.Common.LoginController.Login (WebAPI) in 14191.5759ms
+2025-11-29 15:34:43.565 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.Common.LoginController.Login (WebAPI)'
+2025-11-29 15:34:43.567 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Login/Login application/json-patch+json 134 - 200 677 application/json;+charset=utf-8 14350.5259ms
+2025-11-29 15:38:13.218 +05:30 [INF] 1 servers were removed due to timeout
+2025-11-29 15:42:18.222 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/templates - -
+2025-11-29 15:42:18.225 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler.HandleAuthenticateAsync()
+2025-11-29 15:42:18.289 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'System.IdentityModel.Tokens.Jwt.JwtSecurityToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+2025-11-29 15:42:18.301 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI)'
+2025-11-29 15:42:18.304 +05:30 [INF] Route matched with {action = "GetAllTemplates", controller = "Templates"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllTemplates() on controller WebAPI.Controllers.AuditModule.TemplatesController (WebAPI).
+2025-11-29 15:42:18.316 +05:30 [INF] Fetching all templates
+2025-11-29 15:42:18.320 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:42:18.392 +05:30 [INF] Executed DbCommand (59ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[accreditation_body], [t].[created_at], [t].[created_by], [t].[edition], [t].[has_chapters], [t].[has_section], [t].[has_standards], [t].[isactive], [t].[Isdeleted], [t].[main_category_id], [t].[name], [t].[requires_metrics], [t].[status], [t].[sub_category_id], [t].[type], [t].[updated_at], [t].[updated_by], [t].[version], [t4].[Id], [t4].[code], [t4].[created_at], [t4].[created_by], [t4].[description], [t4].[display_order], [t4].[IsDeleted], [t4].[name], [t4].[template_id], [t4].[updated_at], [t4].[updated_by], [t4].[Id0], [t4].[chapter_id], [t4].[created_at0], [t4].[created_by0], [t4].[display_order0], [t4].[IsDeleted0], [t4].[template_id0], [t4].[updated_at0], [t4].[updated_by0], [t4].[code0], [t4].[description0], [t4].[name0], [t4].[Id00], [t4].[created_by00], [t4].[created_datetime], [t4].[display_order00], [t4].[IsDeleted00], [t4].[MetricId], [t4].[MetricType], [t4].[standard_id], [t4].[template_id00], [t4].[updated_by00], [t4].[updated_datetime], [t4].[code00], [t4].[description00], [t4].[name00], [t6].[Id], [t6].[created_at], [t6].[created_by], [t6].[description], [t6].[display_order], [t6].[IsDeleted], [t6].[name], [t6].[template_id], [t6].[updated_at], [t6].[updated_by], [t6].[Id0], [t6].[chapter_id], [t6].[code], [t6].[created_at0], [t6].[created_by0], [t6].[description0], [t6].[display_order0], [t6].[IsDeleted0], [t6].[main_category_id], [t6].[max_score], [t6].[question_text], [t6].[question_type], [t6].[section_id], [t6].[sub_category_id], [t6].[template_id0], [t6].[updated_at0], [t6].[updated_by0], [t10].[Id], [t10].[chapter_id], [t10].[code], [t10].[created_at], [t10].[created_by], [t10].[description], [t10].[display_order], [t10].[IsDeleted], [t10].[main_category_id], [t10].[max_score], [t10].[question_text], [t10].[question_type], [t10].[section_id], [t10].[sub_category_id], [t10].[template_id], [t10].[updated_at], [t10].[updated_by]
+FROM [Ahuser].[tbl_Demo_Template] AS [t]
+LEFT JOIN (
+    SELECT [t0].[Id], [t0].[code], [t0].[created_at], [t0].[created_by], [t0].[description], [t0].[display_order], [t0].[IsDeleted], [t0].[name], [t0].[template_id], [t0].[updated_at], [t0].[updated_by], [t2].[Id] AS [Id0], [t2].[chapter_id], [t2].[created_at] AS [created_at0], [t2].[created_by] AS [created_by0], [t2].[display_order] AS [display_order0], [t2].[IsDeleted] AS [IsDeleted0], [t2].[template_id] AS [template_id0], [t2].[updated_at] AS [updated_at0], [t2].[updated_by] AS [updated_by0], [t2].[code] AS [code0], [t2].[description] AS [description0], [t2].[name] AS [name0], [t2].[Id0] AS [Id00], [t2].[created_by0] AS [created_by00], [t2].[created_datetime], [t2].[display_order0] AS [display_order00], [t2].[IsDeleted0] AS [IsDeleted00], [t2].[MetricId], [t2].[MetricType], [t2].[standard_id], [t2].[template_id0] AS [template_id00], [t2].[updated_by0] AS [updated_by00], [t2].[updated_datetime], [t2].[code0] AS [code00], [t2].[description0] AS [description00], [t2].[name0] AS [name00]
+    FROM [Ahuser].[tbl_Demo_Chapter] AS [t0]
+    LEFT JOIN (
+        SELECT [t1].[Id], [t1].[chapter_id], [t1].[created_at], [t1].[created_by], [t1].[display_order], [t1].[IsDeleted], [t1].[template_id], [t1].[updated_at], [t1].[updated_by], [t1].[code], [t1].[description], [t1].[name], [t3].[Id] AS [Id0], [t3].[created_by] AS [created_by0], [t3].[created_datetime], [t3].[display_order] AS [display_order0], [t3].[IsDeleted] AS [IsDeleted0], [t3].[MetricId], [t3].[MetricType], [t3].[standard_id], [t3].[template_id] AS [template_id0], [t3].[updated_by] AS [updated_by0], [t3].[updated_datetime], [t3].[code] AS [code0], [t3].[description] AS [description0], [t3].[name] AS [name0]
+        FROM [Ahuser].[tbl_Demo_Standard] AS [t1]
+        LEFT JOIN (
+            SELECT [t5].[Id], [t5].[created_by], [t5].[created_datetime], [t5].[display_order], [t5].[IsDeleted], [t5].[MetricId], [t5].[MetricType], [t5].[standard_id], [t5].[template_id], [t5].[updated_by], [t5].[updated_datetime], [t5].[code], [t5].[description], [t5].[name]
+            FROM [Ahuser].[tbl_Demo_MeasurableElement] AS [t5]
+            WHERE [t5].[IsDeleted] = CAST(0 AS bit)
+        ) AS [t3] ON [t1].[Id] = [t3].[standard_id]
+        WHERE [t1].[IsDeleted] = CAST(0 AS bit)
+    ) AS [t2] ON [t0].[Id] = [t2].[chapter_id]
+    WHERE [t0].[IsDeleted] = CAST(0 AS bit)
+) AS [t4] ON [t].[Id] = [t4].[template_id]
+LEFT JOIN (
+    SELECT [t7].[Id], [t7].[created_at], [t7].[created_by], [t7].[description], [t7].[display_order], [t7].[IsDeleted], [t7].[name], [t7].[template_id], [t7].[updated_at], [t7].[updated_by], [t8].[Id] AS [Id0], [t8].[chapter_id], [t8].[code], [t8].[created_at] AS [created_at0], [t8].[created_by] AS [created_by0], [t8].[description] AS [description0], [t8].[display_order] AS [display_order0], [t8].[IsDeleted] AS [IsDeleted0], [t8].[main_category_id], [t8].[max_score], [t8].[question_text], [t8].[question_type], [t8].[section_id], [t8].[sub_category_id], [t8].[template_id] AS [template_id0], [t8].[updated_at] AS [updated_at0], [t8].[updated_by] AS [updated_by0]
+    FROM [Ahuser].[tbl_Demo_Section] AS [t7]
+    LEFT JOIN (
+        SELECT [t9].[Id], [t9].[chapter_id], [t9].[code], [t9].[created_at], [t9].[created_by], [t9].[description], [t9].[display_order], [t9].[IsDeleted], [t9].[main_category_id], [t9].[max_score], [t9].[question_text], [t9].[question_type], [t9].[section_id], [t9].[sub_category_id], [t9].[template_id], [t9].[updated_at], [t9].[updated_by]
+        FROM [Ahuser].[tbl_Demo_Question] AS [t9]
+        WHERE [t9].[IsDeleted] = CAST(0 AS bit)
+    ) AS [t8] ON [t7].[Id] = [t8].[section_id]
+    WHERE [t7].[IsDeleted] = CAST(0 AS bit)
+) AS [t6] ON [t].[Id] = [t6].[template_id]
+LEFT JOIN (
+    SELECT [t11].[Id], [t11].[chapter_id], [t11].[code], [t11].[created_at], [t11].[created_by], [t11].[description], [t11].[display_order], [t11].[IsDeleted], [t11].[main_category_id], [t11].[max_score], [t11].[question_text], [t11].[question_type], [t11].[section_id], [t11].[sub_category_id], [t11].[template_id], [t11].[updated_at], [t11].[updated_by]
+    FROM [Ahuser].[tbl_Demo_Question] AS [t11]
+    WHERE [t11].[IsDeleted] = CAST(0 AS bit)
+) AS [t10] ON ([t].[Id] = [t10].[template_id]) AND [t10].[section_id] IS NULL
+WHERE [t].[Isdeleted] = CAST(0 AS bit)
+ORDER BY [t].[Id], [t4].[Id], [t4].[Id0], [t4].[Id00], [t6].[Id], [t6].[Id0]
+2025-11-29 15:42:18.479 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 15:42:18.527 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI) in 212.4139ms
+2025-11-29 15:42:18.530 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.TemplatesController.GetAllTemplates (WebAPI)'
+2025-11-29 15:42:18.532 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/templates - - - 200 123172 application/json;+charset=utf-8 309.6289ms
+2025-11-29 15:58:59.812 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - -
+2025-11-29 15:58:59.815 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - - - 200 - text/html;charset=utf-8 2.6888ms
+2025-11-29 15:59:05.566 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - -
+2025-11-29 15:59:05.700 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 134.3186ms
+2025-11-29 15:59:49.127 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/AuditSchedule - -
+2025-11-29 15:59:49.128 +05:30 [INF] Executing endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-11-29 15:59:49.132 +05:30 [INF] Route matched with {action = "GetAllSchedules", controller = "AuditSchedule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[WebAPI.Models.Common.Result]] GetAllSchedules() on controller WebAPI.Controllers.AuditModule.AuditScheduleController (WebAPI).
+2025-11-29 15:59:49.139 +05:30 [INF] Entity Framework Core 6.0.0 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:6.0.0' with options: None
+2025-11-29 15:59:49.188 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[AuditScheduleId], [a].[AuditEndDate], [a].[AuditFrequency], [a].[AuditName], [a].[AuditStartDate], [a].[AuditStatus], [a].[CreatedAt], [a].[CreatedBy], [a].[DepartmentIds], [a].[IcalUid], [a].[IsActive], [a].[ReminderDaysBefore], [a].[ReportingDeadline], [a].[TemplateId], [a].[TemplateType], [a].[UpdatedAt], [a].[UpdatedBy], [t].[Id], [t].[accreditation_body], [t].[created_at], [t].[created_by], [t].[edition], [t].[has_chapters], [t].[has_section], [t].[has_standards], [t].[isactive], [t].[Isdeleted], [t].[main_category_id], [t].[name], [t].[requires_metrics], [t].[status], [t].[sub_category_id], [t].[type], [t].[updated_at], [t].[updated_by], [t].[version]
+FROM [Ahuser].[AM_AuditSchedule_1] AS [a]
+INNER JOIN [Ahuser].[tbl_Demo_Template] AS [t] ON [a].[TemplateId] = [t].[Id]
+WHERE [a].[IsActive] = CAST(1 AS bit)
+ORDER BY [a].[CreatedAt] DESC
+2025-11-29 15:59:49.228 +05:30 [INF] Executing OkObjectResult, writing value of type 'WebAPI.Models.Common.Result'.
+2025-11-29 15:59:49.234 +05:30 [INF] Executed action WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI) in 99.505ms
+2025-11-29 15:59:49.238 +05:30 [INF] Executed endpoint 'WebAPI.Controllers.AuditModule.AuditScheduleController.GetAllSchedules (WebAPI)'
+2025-11-29 15:59:49.242 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/AuditSchedule - - - 200 8015 application/json;+charset=utf-8 115.1240ms
+2025-11-29 16:03:41.152 +05:30 [INF] Execution ServerWatchdog recovered from the Faulted state after 00:05:01.0116127 and is in the Running state now
+2025-11-29 16:42:24.740 +05:30 [WRN] Server nikhil:32048:7f37d93e was considered dead by other servers, restarting...
+2025-11-29 16:42:24.742 +05:30 [INF] Server nikhil:32048:7f37d93e caught restart signal...
+2025-11-29 16:42:24.745 +05:30 [WRN] Server nikhil:32048:7f37d93e stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2025-11-29 16:42:24.768 +05:30 [INF] Server nikhil:32048:7f37d93e successfully reported itself as stopped in 18.3454 ms
+2025-11-29 16:42:24.771 +05:30 [INF] Server nikhil:32048:7f37d93e has been stopped in total 25.9414 ms
+2025-11-29 16:42:24.803 +05:30 [INF] Server nikhil:32048:81a5d079 successfully announced in 30.4198 ms
+2025-11-29 16:42:24.806 +05:30 [INF] Server nikhil:32048:81a5d079 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-29 16:42:24.816 +05:30 [INF] Server nikhil:32048:81a5d079 all the dispatchers started
