@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Respository",
+    "\\Respository\\Contracts",
+    "\\Respository\\Contracts\\AuditModule",
+    "\\Respository\\Implementation",
+    "\\Respository\\Implementation\\AuditModule",
+    "\\Services",
+    "\\Services\\Contracts",
+    "\\Services\\Contracts\\AuditModule",
+    "\\Services\\Implementation",
+    "\\Services\\Implementation\\AuditModule"
+  ],
+  "SelectedNode": "\\Services\\Implementation\\AuditModule\\AMTempletRepository.cs",
+  "PreviewInSolutionExplorer": false
+}
